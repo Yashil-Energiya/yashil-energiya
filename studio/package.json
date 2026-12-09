@@ -14,15 +14,15 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@sanity/locale-ru-kz": "^1.1.36",
-    "@sanity/table": "^3.1.21",
+    "@sanity/locale-ru-kz": "^1.1.37",
+    "@sanity/table": "^3.1.22",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
-    "sanity": "^6.23.0",
-    "styled-components": "^6.6.0"
+    "sanity": "^6.27.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "^6.0.3"
   }
 }
