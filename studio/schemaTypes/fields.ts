@@ -107,17 +107,23 @@ export const localizedAltField = defineField({
 export function sharedImageField(
   name: string,
   title: string,
-  { required = false }: { required?: boolean } = {},
+  { recommended = false }: { recommended?: boolean } = {},
 ) {
   return defineField({
     name,
     title,
     type: "image",
     group: COMMON_GROUP,
-    description: "Одно изображение для всех языков.",
+    description:
+      "Одно изображение для всех языков. Чтобы убрать фото с сайта: меню «⋮» на изображении → «Очистить поле» → опубликовать.",
     options: { hotspot: true },
     fields: [localizedAltField],
-    validation: required ? (rule) => rule.required() : undefined,
+    validation: recommended
+      ? (rule) =>
+          rule
+            .required()
+            .warning("Без обложки на сайте будет стандартная картинка")
+      : undefined,
   });
 }
 
