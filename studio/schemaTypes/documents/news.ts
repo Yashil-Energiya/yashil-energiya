@@ -24,7 +24,7 @@ export const news = defineType({
       initialValue: () => new Date().toISOString().slice(0, 10),
       validation: (rule) => rule.required(),
     }),
-    sharedImageField("cover", "Обложка", { required: true }),
+    sharedImageField("cover", "Обложка", { recommended: true }),
     entryIdField,
     ...localizedFields([
       defineField({
