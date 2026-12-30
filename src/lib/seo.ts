@@ -392,7 +392,7 @@ export function optimizedOgImagePath(
 
     const params = new URLSearchParams({
       src: source,
-      v: "2",
+      v: "3",
     });
 
     if (options?.title) {

@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArticlesService } from "services/articles.service";
 import { NewsService } from "services/news.service";
 import { PlantService } from "services/plants.service";
 import { loadWithFallback } from "@/lib/cms-locale";
+import { createMetadata } from "@/lib/seo";
 import s from "./page.module.scss";
 import { SearchPageForm } from "./SearchPageForm";
 
@@ -86,6 +88,21 @@ async function getCmsResults(locale: string): Promise<SearchResult[]> {
         }))
       : []),
   ];
+}
+
+export async function generateMetadata({
+  params,
+}: SearchPageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "SearchPage" });
+
+  return createMetadata({
+    locale,
+    path: "/search",
+    title: t("title"),
+    description: t("label"),
+    noIndex: true,
+  });
 }
 
 export default async function SearchPage({

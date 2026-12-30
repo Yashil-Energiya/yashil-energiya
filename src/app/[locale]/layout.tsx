@@ -5,7 +5,8 @@ import { TheHeader } from "@/components/HeaderComponent/TheHeader";
 import { TheFooter } from "@/components/FooterComponent/TheFooter";
 import { TheFooterMinimal } from "@/components/FooterComponent/TheFooterMinimal";
 import { FooterSwitcher } from "@/components/FooterComponent/FooterSwitcher";
-import { NextIntlClientProvider, Locale, hasLocale } from "next-intl";
+import { Locale, hasLocale } from "next-intl";
+import { ClientMessages } from "@/i18n/ClientMessages";
 import ScrollToTopButton from "@/components/ui/ScrollButton/ScrollToTopButton";
 import { TheAssistant } from "@/components/AssistantComponent/TheAssistant";
 import { routing } from "@/i18n/routing";
@@ -86,7 +87,7 @@ export default async function RootLayout({ children, params }: Props) {
           }}
         />
         <div className="wrapper">
-          <NextIntlClientProvider>
+          <ClientMessages>
             <TheHeader />
             <main className="main">
               {children}
@@ -97,7 +98,7 @@ export default async function RootLayout({ children, params }: Props) {
               minimal={<TheFooterMinimal />}
             />
             <TheAssistant />
-          </NextIntlClientProvider>
+          </ClientMessages>
         </div>
         <ThirdPartyScripts gaMeasurementId={gaMeasurementId} />
       </body>

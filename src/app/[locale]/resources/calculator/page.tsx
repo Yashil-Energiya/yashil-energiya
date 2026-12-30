@@ -1,6 +1,7 @@
 import { TheHero } from "@/components/HeroComponent/TheHero";
 import { SolarCalculator } from "@/components/SolarCalculator/SolarCalculator";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ClientMessages } from "@/i18n/ClientMessages";
 
 export default async function CalculatorPage({
   params,
@@ -14,7 +15,9 @@ export default async function CalculatorPage({
   return (
     <>
       <TheHero title1={t("title")} url1="resources/calculator" />
-      <SolarCalculator />
+      <ClientMessages include={["CalculatorPage"]}>
+        <SolarCalculator />
+      </ClientMessages>
     </>
   );
 }

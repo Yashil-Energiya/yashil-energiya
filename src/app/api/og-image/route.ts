@@ -82,8 +82,15 @@ function createTextPath({
   return `<path d="${d}" fill="#ffffff"/>`;
 }
 
+// The font has no emoji; a missing glyph would be drawn as an empty box.
+function dropMissingGlyphs(text: string) {
+  return [...text]
+    .filter((char) => textToSvg.font.charToGlyphIndex(char) > 0)
+    .join("");
+}
+
 function createOverlay(title: string, cta: string) {
-  const titleLines = wrapText(title, 33, 3);
+  const titleLines = wrapText(dropMissingGlyphs(title), 33, 3);
   const titlePaths = titleLines
     .map(
       (line, index) =>
@@ -102,7 +109,7 @@ function createOverlay(title: string, cta: string) {
     fontSize: 26,
   });
   const ctaPath = createTextPath({
-    text: cta,
+    text: dropMissingGlyphs(cta),
     x: 163,
     y: 527,
     fontSize: 22,
