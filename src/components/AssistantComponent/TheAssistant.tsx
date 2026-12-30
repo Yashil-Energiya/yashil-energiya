@@ -520,28 +520,18 @@ export const TheAssistant = () => {
   return (
     <>
       {teaser && !isOpen && (
-        <div
-          className={cn(styles.teaser, styles.teaserVisible)}
-          role="button"
-          tabIndex={0}
-          onClick={openPanel}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" || e.key === " ") {
-              e.preventDefault();
-              openPanel();
-            }
-          }}
-        >
-          <span className={styles.teaserText}>
+        <div className={cn(styles.teaser, styles.teaserVisible)}>
+          <button
+            type="button"
+            className={styles.teaserText}
+            onClick={openPanel}
+          >
             {teaser === "answer" ? t("teaserAnswer") : t("teaserGreeting")}
-          </span>
+          </button>
           <button
             type="button"
             className={styles.teaserClose}
-            onClick={(e) => {
-              e.stopPropagation();
-              setTeaser(null);
-            }}
+            onClick={() => setTeaser(null)}
             aria-label={t("close")}
           >
             <X size={14} aria-hidden />

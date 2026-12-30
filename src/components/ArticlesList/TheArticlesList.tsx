@@ -56,6 +56,7 @@ export const TheArticlesList = ({
               locale={contentLocale}
             >
               {linkLabel}
+              <span className={s.linkContext}>: {title}</span>
             </Link>
           </div>
         </article>

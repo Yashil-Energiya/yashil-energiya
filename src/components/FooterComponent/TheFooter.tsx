@@ -55,10 +55,11 @@ export const TheFooter = async () => {
             </Link>
             <p className={s.mission}>{t("mission")}</p>
             <ul className={s.socialLinks}>
-              {socialLinks.map(({ url, path }) => (
+              {socialLinks.map(({ name, url, path }) => (
                 <li key={path}>
                   <Link
                     href={url}
+                    aria-label={name}
                     className={s.socialLink}
                     target="_blank"
                     rel="noopener noreferrer"

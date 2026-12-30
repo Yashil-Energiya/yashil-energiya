@@ -15,9 +15,10 @@ export const TheFooterMinimal = async () => {
       <div className="container">
         <div className={s.content}>
           <div className={s.socialLinks}>
-            {socialLinks.map(({ url, path }) => (
+            {socialLinks.map(({ name, url, path }) => (
               <Link
                 href={url}
+                aria-label={name}
                 className={s.socialLink}
                 key={path}
                 target="_blank"

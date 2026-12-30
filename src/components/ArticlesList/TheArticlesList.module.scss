@@ -120,3 +120,7 @@
     }
   }
 }
+
+.linkContext {
+  @include visually-hidden;
+}
