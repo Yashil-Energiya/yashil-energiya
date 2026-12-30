@@ -26,6 +26,7 @@ declare module "text-to-svg" {
 
   type TextToSvgRenderer = {
     getD: (text: string, options?: TextToSvgOptions) => string;
+    font: { charToGlyphIndex: (char: string) => number };
   };
 
   const TextToSVG: {
