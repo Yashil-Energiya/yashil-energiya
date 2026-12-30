@@ -1,15 +1,15 @@
 //colors
-$primaryColor: #12903e;
+$primaryColor: #11873a; // brand green, 4.6:1 on white (WCAG AA)
 $secondaryColor: #5cb63f;
 $whiteColor: #ffffff;
 $blackColor: #2b2b2b;
 
 // corporate design tokens (redesign 2026)
-$green-primary: #12903e; // == $primaryColor, kept as semantic alias
+$green-primary: $primaryColor; // semantic alias
 $green-deep: #244d33; // dark plates, gradients, dark button hover
 $green-ink: #07130d; // darkest background (bottom of footer gradient)
 $mint-bg: #eef5f0; // light section / card backgrounds
-$green-tint: rgba(18, 144, 62, 0.14); // light highlights, badge backgrounds
+$green-tint: rgba($primaryColor, 0.14); // light highlights, badge backgrounds
 $ink: #2b2b2b; // == $blackColor, primary text
 $gray-green: #5f6f66; // secondary text, captions, metadata
 $gray-green-soft: #7c8a81; // lighter secondary text on dark/mint
@@ -40,4 +40,15 @@ $ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   @media (hover: hover) and (pointer: fine) {
     @content;
   }
+}
+
+// text for screen readers and search engines only
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

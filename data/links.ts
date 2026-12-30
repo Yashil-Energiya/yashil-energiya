@@ -86,18 +86,22 @@ export const menuLinks = [
 
 export const socialLinks = [
   {
+    name: "Instagram",
     url: "https://www.instagram.com/yashilenergiyauz?igsh=MXNuYjFjNmJncmU0Zw%3D%3D&utm_source=qr",
     path: "/socialsLogo/instagram.svg",
   },
   {
+    name: "Facebook",
     url: "https://www.facebook.com/profile.php?id=61590344596892",
     path: "/socialsLogo/facebook.svg",
   },
   {
+    name: "Telegram",
     url: "https://t.me/yashilenergiyauz",
     path: "/socialsLogo/tg.svg",
   },
   {
+    name: "LinkedIn",
     url: "https://www.linkedin.com/company/yashil-energiya/",
     path: "/socialsLogo/linkedin.svg",
   },
