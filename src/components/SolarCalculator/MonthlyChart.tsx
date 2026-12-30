@@ -103,7 +103,7 @@ export const MonthlyChart = ({
           <Legend wrapperStyle={{ fontSize: 13, paddingTop: 8 }} />
           <Bar
             dataKey={generationLabel}
-            fill="#12903e"
+            fill="#11873a"
             radius={[4, 4, 0, 0]}
             isAnimationActive={false}
           />

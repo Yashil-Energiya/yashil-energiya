@@ -21,7 +21,7 @@
       rgba($secondaryColor, 0.55),
       transparent 58%
     ),
-    linear-gradient(135deg, #12903e 0%, #0c6f30 58%, #0a5828 100%);
+    linear-gradient(135deg, $primaryColor 0%, #0c6f30 58%, #0a5828 100%);
   box-shadow: 0 34px 68px rgba(12, 111, 48, 0.3);
 }
 

@@ -32,7 +32,7 @@ export async function TheLastNews() {
           >
             <path
               d="M1 13L7.0251 7L1 1"
-              stroke="#12903E"
+              stroke="currentColor"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
