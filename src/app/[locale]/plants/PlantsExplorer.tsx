@@ -11,6 +11,7 @@ import {
   installationTimestamp,
   parsePowerKw,
 } from "@/lib/plant-metrics";
+import { foldForSearch } from "lib/uzbek-search";
 import type { Plant } from "services/plants.service";
 import s from "./PlantsExplorer.module.scss";
 
@@ -87,10 +88,10 @@ export const PlantsExplorer = ({ plants }: PlantsExplorerProps) => {
   }, [plants]);
 
   const filteredPlants = useMemo(() => {
-    const query = appliedQuery.trim().toLowerCase();
+    const query = foldForSearch(appliedQuery.trim());
 
     const matched = plants.filter((plant) => {
-      if (query && !plant.title.toLowerCase().includes(query)) return false;
+      if (query && !foldForSearch(plant.title).includes(query)) return false;
       if (appliedRegion && extractRegion(plant.address) !== appliedRegion) {
         return false;
       }

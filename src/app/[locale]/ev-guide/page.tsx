@@ -36,20 +36,20 @@ const copy = {
       "Семь понятных действий: найти станцию, запустить сессию и безопасно завершить зарядку.",
   },
   uz: {
-    metaTitle: "Elektromobilni quvvatlash yo'riqnomasi",
+    metaTitle: "Elektromobilni quvvatlaş yöriqnomasi",
     metaDescription:
-      "Yashil Energiya orqali elektromobilni quvvatlash bo'yicha bosqichma-bosqich yo'riqnoma.",
-    eyebrow: "Quvvatlash yo'riqnomasi",
-    title: "Elektromobilni quvvatlash oson",
+      "Yashil Energiya orqali elektromobilni quvvatlaş böyiça bosqiçma-bosqiç yöriqnoma.",
+    eyebrow: "Quvvatlaş yöriqnomasi",
+    title: "Elektromobilni quvvatlaş oson",
     subtitle:
-      "Stansiyani topish, seansni boshlash va quvvatlashni xavfsiz yakunlash uchun yetti aniq bosqich.",
+      "Stansiyani topiş, seansni boşlaş va quvvatlaşni xavfsiz yakunlaş uçun yetti aniq bosqiç.",
   },
 } satisfies Record<Locale, Record<string, string>>;
 
 const backCopy = {
   en: "Back to links",
   ru: "Назад к ссылкам",
-  uz: "Havolalarga qaytish",
+  uz: "Havolalarga qaytiş",
 } satisfies Record<Locale, string>;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

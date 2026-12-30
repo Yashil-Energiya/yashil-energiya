@@ -3,7 +3,7 @@
 export const LANGUAGES = [
   { id: "en", title: "English" },
   { id: "ru", title: "Русский" },
-  { id: "uz", title: "Oʻzbekcha" },
+  { id: "uz", title: "Özbekça" },
 ] as const;
 
 export type LanguageId = (typeof LANGUAGES)[number]["id"];

@@ -6,6 +6,7 @@ import { NewsService } from "services/news.service";
 import { PlantService } from "services/plants.service";
 import { loadWithFallback } from "@/lib/cms-locale";
 import { createMetadata } from "@/lib/seo";
+import { foldForSearch } from "lib/uzbek-search";
 import s from "./page.module.scss";
 import { SearchPageForm } from "./SearchPageForm";
 
@@ -38,8 +39,8 @@ const staticPages = [
 ] as const;
 
 function matches(result: SearchResult, query: string) {
-  const haystack = `${result.title} ${result.description} ${result.type}`.toLowerCase();
-  return haystack.includes(query.toLowerCase());
+  const haystack = `${result.title} ${result.description} ${result.type}`;
+  return foldForSearch(haystack).includes(foldForSearch(query));
 }
 
 async function getCmsResults(locale: string): Promise<SearchResult[]> {
