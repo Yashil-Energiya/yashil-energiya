@@ -8,6 +8,7 @@ import { absoluteUrl, siteName } from "@/lib/seo";
 import { TaplinkLocaleSwitcher } from "../taplink/TaplinkLocaleSwitcher";
 import s from "../taplink/page.module.scss";
 import { setRequestLocale } from "next-intl/server";
+import { ClientMessages } from "@/i18n/ClientMessages";
 
 type Locale = "en" | "ru" | "uz";
 
@@ -116,7 +117,9 @@ export default async function EvGuidePage({ params }: Props) {
           <p className={s.subtitle}>{t.subtitle}</p>
         </div>
 
-        <ChargingGuide compact />
+        <ClientMessages include={["ChargingGuide"]}>
+          <ChargingGuide compact />
+        </ClientMessages>
 
         <div className={s.evGuideActions}>
           <Link className={s.backLink} href="/taplink">
