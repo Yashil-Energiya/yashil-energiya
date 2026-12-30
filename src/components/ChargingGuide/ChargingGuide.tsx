@@ -26,10 +26,10 @@ const linkLabels = {
     scanQr: "Сканировать QR",
   },
   uz: {
-    app: "Ilovani ochish",
-    topUp: "Balansni to'ldirish",
+    app: "Ilovani oçiş",
+    topUp: "Balansni töldiriş",
     stations: "Stansiyalar xaritasi",
-    scanQr: "QR skanerlash",
+    scanQr: "QR skanerlaş",
   },
 };
 

@@ -25,7 +25,8 @@ const gaMeasurementId =
   process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-Q1YP3BBCL1";
 
 const sofia = Sofia_Sans({
-  subsets: ["latin", "cyrillic"],
+  // latin-ext holds the Uzbek ğ and ş
+  subsets: ["latin", "latin-ext", "cyrillic"],
   display: "swap",
 });
 

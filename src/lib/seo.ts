@@ -58,9 +58,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Yashil Energiya развивает солнечные электростанции, микроГЭС и зарядную инфраструктуру для электромобилей в Узбекистане.",
     },
     uz: {
-      title: "Yashil Energiya - O'zbekistonda qayta tiklanuvchi energiya",
+      title: "Yashil Energiya - Özbekistonda qayta tiklanuvçi energiya",
       description:
-        "Yashil Energiya O'zbekistonda quyosh fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlash infratuzilmasini rivojlantiradi.",
+        "Yashil Energiya Özbekistonda quyoş fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlaş infratuzilmasini rivojlantiradi.",
     },
   },
   about: {
@@ -77,7 +77,7 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
     uz: {
       title: "Kompaniya haqida",
       description:
-        "Yashil Energiya missiyasi, qayta tiklanuvchi energiya loyihalari, yutuqlari va O'zbekiston yashil iqtisodiyotiga qo'shayotgan hissasi.",
+        "Yashil Energiya missiyasi, qayta tiklanuvçi energiya loyihalari, yutuqlari va Özbekiston yaşil iqtisodiyotiga qöşayotgan hissasi.",
     },
   },
   ceo: {
@@ -108,7 +108,7 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
     uz: {
       title: "Yangiliklar",
       description:
-        "Yashil Energiya kompaniyasining qayta tiklanuvchi energiya loyihalari va faoliyati bo'yicha so'nggi yangiliklari.",
+        "Yashil Energiya kompaniyasining qayta tiklanuvçi energiya loyihalari va faoliyati böyiça sönggi yangiliklari.",
     },
   },
   articles: {
@@ -125,7 +125,7 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
     uz: {
       title: "Maqolalar",
       description:
-        "Yashil Energiya ekspert maqolalari: qayta tiklanuvchi energiya, yashil texnologiyalar va barqaror rivojlanish.",
+        "Yashil Energiya ekspert maqolalari: qayta tiklanuvçi energiya, yaşil texnologiyalar va barqaror rivojlaniş.",
     },
   },
   procurements: {
@@ -157,9 +157,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Солнечные электростанции и инфраструктура чистой энергетики, развиваемая Yashil Energiya в Узбекистане.",
     },
     uz: {
-      title: "Quyosh fotoelektr stansiyalari",
+      title: "Quyoş fotoelektr stansiyalari",
       description:
-        "Yashil Energiya tomonidan O'zbekistonda rivojlantirilayotgan quyosh fotoelektr stansiyalari va toza energetika infratuzilmasi.",
+        "Yashil Energiya tomonidan Özbekistonda rivojlantirilayotgan quyoş fotoelektr stansiyalari va toza energetika infratuzilmasi.",
     },
   },
   microges: {
@@ -174,9 +174,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Проекты малых и микрогидроэлектростанций Yashil Energiya с использованием водных ресурсов для развития возобновляемой энергетики Узбекистана.",
     },
     uz: {
-      title: "Mikro GES va kichik gidroenergetika",
+      title: "Mikro GES va kiçik gidroenergetika",
       description:
-        "Yashil Energiya suv resurslaridan foydalanib O'zbekistonda qayta tiklanuvchi elektr energiyasi uchun kichik va mikro GES loyihalarini rivojlantiradi.",
+        "Yashil Energiya suv resurslaridan foydalanib Özbekistonda qayta tiklanuvçi elektr energiyasi uçun kiçik va mikro GES loyihalarini rivojlantiradi.",
     },
   },
   chargingstation: {
@@ -191,9 +191,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Проекты зарядных станций Yashil Energiya для развития электромобильности и чистой транспортной инфраструктуры Узбекистана.",
     },
     uz: {
-      title: "Elektromobillarni quvvatlash stansiyalari",
+      title: "Elektromobillarni quvvatlaş stansiyalari",
       description:
-        "Yashil Energiya elektromobillarni quvvatlash stansiyalari O'zbekistonda ekologik transport infratuzilmasini rivojlantiradi.",
+        "Yashil Energiya elektromobillarni quvvatlaş stansiyalari Özbekistonda ekologik transport infratuzilmasini rivojlantiradi.",
     },
   },
   chargingstationPublicOffer: {
@@ -210,7 +210,7 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
     uz: {
       title: "Ommaviy oferta | Charging Stations",
       description:
-        "Yashil Energiya quvvatlash stansiyalari orqali elektr transport vositalarini quvvatlash xizmatlarini ko‘rsatish bo‘yicha ommaviy oferta.",
+        "Yashil Energiya quvvatlaş stansiyalari orqali elektr transport vositalarini quvvatlaş xizmatlarini körsatiş böyiça ommaviy oferta.",
     },
   },
   installationRequest: {
@@ -225,9 +225,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Порядок подачи заявки, необходимые документы и контакты для организаций, которые хотят разместить солнечную станцию Yashil Energiya.",
     },
     uz: {
-      title: "O'rnatish obyektiga qanday aylanish mumkin",
+      title: "Örnatiş obyektiga qanday aylaniş mumkin",
       description:
-        "Yashil Energiya quyosh stansiyasini joylashtirish uchun ariza tartibi, kerakli hujjatlar va kontaktlar.",
+        "Yashil Energiya quyoş stansiyasini joylaştiriş uçun ariza tartibi, kerakli hujjatlar va kontaktlar.",
     },
   },
   plants: {
@@ -242,9 +242,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Солнечные электростанции Yashil Energiya: мощности, адреса, показатели выработки и экологический эффект.",
     },
     uz: {
-      title: "QFESlar ro'yxati",
+      title: "QFESlar röyxati",
       description:
-        "Yashil Energiya quyosh fotoelektr stansiyalari: quvvat, manzil, ishlab chiqarish va ekologik samaradorlik ko'rsatkichlari.",
+        "Yashil Energiya quyoş fotoelektr stansiyalari: quvvat, manzil, işlab çiqariş va ekologik samaradorlik körsatkiçlari.",
     },
   },
   documents: {
@@ -276,9 +276,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Оцените потребление, подберите мощность солнечной станции и рассчитайте экономию и окупаемость с учётом нетто-биллинга Узбекистана — калькулятор Yashil Energiya.",
     },
     uz: {
-      title: "Quyosh stansiyasi kalkulyatori",
+      title: "Quyoş stansiyasi kalkulyatori",
       description:
-        "Elektr energiyasi sarfini baholang, quyosh stansiyasi quvvatini tanlang va O'zbekiston netto-billing qoidalari asosida tejamkorlik va qoplanish muddatini hisoblang.",
+        "Elektr energiyasi sarfini baholang, quyoş stansiyasi quvvatini tanlang va Özbekiston netto-billing qoidalari asosida tejamkorlik va qoplaniş muddatini hisoblang.",
     },
   },
   contacts: {
@@ -295,7 +295,7 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
     uz: {
       title: "Kontaktlar",
       description:
-        "Yashil Energiya kontaktlari: Toshkentdagi manzil, telefon, elektron pochta va bo'limlar bilan aloqa.",
+        "Yashil Energiya kontaktlari: Toşkentdagi manzil, telefon, elektron poçta va bölimlar bilan aloqa.",
     },
   },
   vacancies: {
@@ -310,9 +310,9 @@ export const staticSeo: Record<StaticSeoKey, Record<SeoLocale, SeoCopy>> = {
         "Открытые вакансии, требования и карьерные возможности в Yashil Energiya.",
     },
     uz: {
-      title: "Bo'sh ish o'rinlari",
+      title: "Böş iş örinlari",
       description:
-        "Yashil Energiya kompaniyasidagi ochiq vakansiyalar, talablar va karyera imkoniyatlari.",
+        "Yashil Energiya kompaniyasidagi oçiq vakansiyalar, talablar va karyera imkoniyatlari.",
     },
   },
 };

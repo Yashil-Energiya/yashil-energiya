@@ -1,16 +1,16 @@
 {
   "CalculatorCta": {
     "eyebrow": "Onlayn kalkulyator",
-    "title": "Quyosh stansiyangizni 2 daqiqada hisoblang",
-    "description": "Quvvat, narx, tejamkorlik va qoplanish muddatini bilib oling — hududingiz tariflari va «Quyoshli uy» dasturi asosida.",
+    "title": "Quyoş stansiyangizni 2 daqiqada hisoblang",
+    "description": "Quvvat, narx, tejamkorlik va qoplaniş muddatini bilib oling — hududingiz tariflari va «Quyoşli uy» dasturi asosida.",
     "point1": "Quvvat va panellar soni",
-    "point2": "Tejamkorlik va qoplanish muddati",
+    "point2": "Tejamkorlik va qoplaniş muddati",
     "point3": "Mutaxassisdan ariza",
     "button": "Tomingiz imkoniyatini hisoblang",
     "badge": "Bepul · 2 daqiqa"
   },
   "Header": {
-    "main": "Bosh sahifa",
+    "main": "Boş sahifa",
     "about": "Biz haqimizda",
     "company": "Kompaniya",
     "ceo": "Rahbariyat",
@@ -19,33 +19,33 @@
     "articles": "Maqolalar",
     "procurements": "Xaridlar",
     "activity": "Faoliyat",
-    "plants": "QFESlar ro'yxati",
+    "plants": "QFESlar röyxati",
     "solarPanels": "QFES",
     "microGes": "Mikro GES",
-    "chargingStation": "Quvvatlash stansiyalari",
+    "chargingStation": "Quvvatlaş stansiyalari",
     "projects": "Loyihalar",
     "contacts": "Kontaktlar",
     "documents": "Hujjatlar",
-    "vacancies": "Bo'sh ish o'rinlari",
-    "installationRequest": "Mijozimiz bo'lish",
+    "vacancies": "Böş iş örinlari",
+    "installationRequest": "Mijozimiz böliş",
     "resources": "Resurslar",
     "calculator": "Kalkulyator"
   },
   "HomePage": {
-    "title": "Bosh sahifa",
-    "heroTitle": "Yashil Energiya — O'zbekistonning qayta tiklanuvchi energetika operatori",
-    "heroSubtitle": "Barqaror energiya ta'minoti uchun quyosh fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlash infratuzilmasini rivojlantiramiz.",
-    "ctaContact": "Biz bilan bog'lanish",
-    "ctaProjects": "Mijozimiz bo'lish",
+    "title": "Boş sahifa",
+    "heroTitle": "Yashil Energiya — Özbekistonning qayta tiklanuvçi energetika operatori",
+    "heroSubtitle": "Barqaror energiya ta'minoti uçun quyoş fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlaş infratuzilmasini rivojlantiramiz.",
+    "ctaContact": "Biz bilan boğlaniş",
+    "ctaProjects": "Mijozimiz böliş",
     "videoRing": "Yashil Energiya · video",
-    "videoWatch": "Videoni ko'rish",
-    "videoClose": "Videoni yopish",
-    "about": "Biz haqimizda sahifasiga o'tish"
+    "videoWatch": "Videoni köriş",
+    "videoClose": "Videoni yopiş",
+    "about": "Biz haqimizda sahifasiga ötiş"
   },
   "AboutPage": {
     "heroTitle1": "Kompaniya haqida",
     "heroTitle2": "Rahbariyat",
-    "content": "Yashil Energiya - yashil iqtisodiyot dvigateli",
+    "content": "Yashil Energiya - yaşil iqtisodiyot dvigateli",
     "link": "Batafsil",
     "title1": "Bizning missiyamiz",
     "title2": "Faoliyatimiz",
@@ -56,10 +56,10 @@
       "year": "2023",
       "event": [
         {
-          "description": "16.02.2023 yilda \"2023 yilda qayta tiklanuvchi energiya manbalarini va energiya tejovchi texnologiyalarni joriy etishni jadallashtirish chora-tadbirlari to'g'risida\"gi Prezident qarori (PQ–57-son) asosida \"Yashil Energiya\" MChJ tashkil etildi."
+          "description": "16.02.2023 yilda \"2023 yilda qayta tiklanuvçi energiya manbalarini va energiya tejovçi texnologiyalarni joriy etişni jadallaştiriş çora-tadbirlari töğrisida\"gi Prezident qarori (PQ–57-son) asosida \"Yashil Energiya\" MÇJ taşkil etildi."
         },
         {
-          "description": "2023-yil oxiriga kelib \"Yashil Energiya\" MChJ tomonidan o'rnatilgan va ishlab turgan stansiyalar quvvati 20 000 kVt dan ortdi."
+          "description": "2023-yil oxiriga kelib \"Yashil Energiya\" MÇJ tomonidan örnatilgan va işlab turgan stansiyalar quvvati 20 000 kVt dan ortdi."
         }
       ]
     },
@@ -67,10 +67,10 @@
       "year": "2024",
       "event": [
         {
-          "description": "\"Yashil\" iqtisodiyot rivojiga hissa qo'shish maqsadida \"Yashil Energiya\" MChJ tarkibida \"Mini va mikro GES\" va elektromobillarni quvvatlash bilan shug'ullanuvchi \"Quvvatlash stansiyalari\" bo'limlari tashkil etildi."
+          "description": "\"Yaşil\" iqtisodiyot rivojiga hissa qöşiş maqsadida \"Yashil Energiya\" MÇJ tarkibida \"Mini va mikro GES\" va elektromobillarni quvvatlaş bilan şuğullanuvçi \"Quvvatlaş stansiyalari\" bölimlari taşkil etildi."
         },
         {
-          "description": "2024-yil oxiriga kelib \"Yashil Energiya\" MChJ balansidagi mavjud stansiyalar quvvati 48 000 kVt dan ortdi."
+          "description": "2024-yil oxiriga kelib \"Yashil Energiya\" MÇJ balansidagi mavjud stansiyalar quvvati 48 000 kVt dan ortdi."
         }
       ]
     },
@@ -78,13 +78,13 @@
       "year": "2025",
       "event": [
         {
-          "description": "2025-yil 24-sentabrda \"Yashil Energiya\" MChJning 51% ulushi BAAning \"GSU\" kompaniyasi tomonidan sotib olindi."
+          "description": "2025-yil 24-sentabrda \"Yashil Energiya\" MÇJning 51% uluşi BAAning \"GSU\" kompaniyasi tomonidan sotib olindi."
         },
         {
-          "description": "2025-yil 29-sentabrda kompaniya yangi mulkchilik shakliga o'tdi va \"Yashil Energiya\" QK MChJ qo'shma korxonasi sifatida qayta tashkil etildi."
+          "description": "2025-yil 29-sentabrda kompaniya yangi mulkçilik şakliga ötdi va \"Yashil Energiya\" QK MÇJ qöşma korxonasi sifatida qayta taşkil etildi."
         },
         {
-          "description": "2025-yil oxiriga kelib Yashil Energiya faol obyektlarining o'rnatilgan quvvati 130 000 kVt ga yetdi."
+          "description": "2025-yil oxiriga kelib Yashil Energiya faol obyektlarining örnatilgan quvvati 130 000 kVt ga yetdi."
         }
       ]
     },
@@ -92,41 +92,41 @@
       "year": "2026",
       "event": [
         {
-          "description": "Qashqadaryo, Jizzax va Buxoro viloyatlarida elektromobillar uchun 6 ta yangi quvvatlash stansiyasi ishga tushirildi."
+          "description": "Qaşqadaryo, Jizzax va Buxoro viloyatlarida elektromobillar uçun 6 ta yangi quvvatlaş stansiyasi işga tuşirildi."
         }
       ]
     },
-    "paragraph1": "\"Yashil Energiya\" MChJ – O'zbekiston Respublikasida qayta tiklanuvchi energiya manbalarini rivojlantirish va joriy etishga ixtisoslashgan kompaniya. Kompaniyamiz 2023-yil 16-fevralda O'zbekiston Respublikasi Prezidentining PQ-57-son qaroriga asosan tashkil etilgan.",
-    "paragraph2": "Barqaror rivojlanishni ta'minlash va atrof-muhitni muhofaza qilish maqsadida, qayta tiklanuvchi energiya manbalarini keng joriy etish orqali mamlakatimizning energiya mustaqilligiga hissa qo'shish. Bunda dastlab ijtimoiy soha obyektlari sifatli elektr energiyasi bilan ta'minlash asosiy maqsad qilingan.",
+    "paragraph1": "\"Yashil Energiya\" MÇJ – Özbekiston Respublikasida qayta tiklanuvçi energiya manbalarini rivojlantiriş va joriy etişga ixtisoslaşgan kompaniya. Kompaniyamiz 2023-yil 16-fevralda Özbekiston Respublikasi Prezidentining PQ-57-son qaroriga asosan taşkil etilgan.",
+    "paragraph2": "Barqaror rivojlanişni ta'minlaş va atrof-muhitni muhofaza qiliş maqsadida, qayta tiklanuvçi energiya manbalarini keng joriy etiş orqali mamlakatimizning energiya mustaqilligiga hissa qöşiş. Bunda dastlab ijtimoiy soha obyektlari sifatli elektr energiyasi bilan ta'minlaş asosiy maqsad qilingan.",
     "project1": {
-      "title": "Ijtimoiy soha obyektlari, davlat organlari va boshqa tashkilotlarning binolarining tom qismiga quyosh fotoelektr stansiyasini o'rnatish va sifatli elektr energiyasini yetkazib berish.",
+      "title": "Ijtimoiy soha obyektlari, davlat organlari va boşqa taşkilotlarning binolarining tom qismiga quyoş fotoelektr stansiyasini örnatiş va sifatli elektr energiyasini yetkazib beriş.",
       "src": "about-solar.webp"
     },
     "project2": {
-      "title": "Bir vaqting o'zida bir qancha elektr mashinalarini innovatsion qurilmalar yordamida sifatli elektr energiyasi bilan quvvatlash.",
+      "title": "Bir vaqting özida bir qança elektr maşinalarini innovatsion qurilmalar yordamida sifatli elektr energiyasi bilan quvvatlaş.",
       "src": "about-ev-charging.webp"
     },
     "project3": {
-      "title": "O'zbekiston hududida kichik quvvatli gidroelektr stansiyalarini barpo etish va ulardan samarali foydalanishni amalga oshirish.",
+      "title": "Özbekiston hududida kiçik quvvatli gidroelektr stansiyalarini barpo etiş va ulardan samarali foydalanişni amalga oşiriş.",
       "src": "about-micro-hydro.webp"
     },
     "achievement2": {
-      "description": "Hozirda 130 000 kVt quvvatli quyosh fotoelektr stansiyalari ishlab turibdi",
+      "description": "Hozirda 130 000 kVt quvvatli quyoş fotoelektr stansiyalari işlab turibdi",
       "src": "ph:solar-panel"
     },
     "achievement3": {
-      "description": "2 000 ga yaqin ijtimoiy soha obyektlariga quyosh fotoelektr stansiyasi o'rnatilgan",
+      "description": "2 000 ga yaqin ijtimoiy soha obyektlariga quyoş fotoelektr stansiyasi örnatilgan",
       "src": "fluent:building-bank-48-regular"
     },
     "achievement4": {
-      "description": "Yiliga o'rtacha 65 000 MVt·s / yil dan ko'proq toza elektr energiyasi ishlab chiqarilmoqda",
+      "description": "Yiliga örtaça 65 000 MVt·s / yil dan köproq toza elektr energiyasi işlab çiqarilmoqda",
       "src": "hugeicons:energy-ellipse"
     }
   },
   "TheAdvantages": {
-    "title": "Biz erishgan natijalar",
+    "title": "Biz erişgan natijalar",
     "advantage1": {
-      "title": "Ishlab chiqarilgan energiya",
+      "title": "Işlab çiqarilgan energiya",
       "total": "92",
       "unit": "GVt·s",
       "duration": "2"
@@ -138,7 +138,7 @@
       "duration": "1.5"
     },
     "advantage3": {
-      "title": "Tejalgan ko'mir",
+      "title": "Tejalgan kömir",
       "total": "50000",
       "unit": "t",
       "duration": "1.2"
@@ -151,156 +151,156 @@
     }
   },
   "TheLastPlants": {
-    "heroTitle": "QFESlar ro'yxati",
+    "heroTitle": "QFESlar röyxati",
     "title": "Bizning QFESlar",
-    "linkTitle": "Barcha QFESlar"
+    "linkTitle": "Barça QFESlar"
   },
   "TheLastNews": {
     "heroTitle": "Yangiliklar",
     "title": "Yangiliklar",
-    "linkTitle": "Barcha yangiliklar",
-    "lastNewsTitle": "So'nggi yangiliklar",
+    "linkTitle": "Barça yangiliklar",
+    "lastNewsTitle": "Sönggi yangiliklar",
     "link": "Batafsil"
 ,
     "popularEyebrow": "Trend",
     "popularTitle": "Ommabop yangiliklar",
-    "ogCta": "O'qish"
+    "ogCta": "Öqiş"
   },
   "SolarPanelsPage": {
-    "heroTitle": "Quyosh fotoelektr stansiyalari",
-    "title": "Quyosh fotoelektr stansiyalari",
-    "list": "Hozirgi kunda quyosh fotoelektr stansiyalari (QFES) dunyoning ko'plab mamlakatlarida muhim energiya manbai bo'lib bormoqda. Ular:",
+    "heroTitle": "Quyoş fotoelektr stansiyalari",
+    "title": "Quyoş fotoelektr stansiyalari",
+    "list": "Hozirgi kunda quyoş fotoelektr stansiyalari (QFES) dunyoning köplab mamlakatlarida muhim energiya manbai bölib bormoqda. Ular:",
     "listItem1": "Atrof-muhitga zarar yetkazmaydi (toza energiya manbai hisoblanadi).",
-    "listItem2": "Neft, gaz kabi yoqilg'ilarga qaramlikni kamaytiradi.",
-    "listItem3": "Elektr energiyasi narxini pasaytirishga yordam beradi.",
-    "listItem4": "Energiya samaradorligini oshiradi.",
+    "listItem2": "Neft, gaz kabi yoqilğilarga qaramlikni kamaytiradi.",
+    "listItem3": "Elektr energiyasi narxini pasaytirişga yordam beradi.",
+    "listItem4": "Energiya samaradorligini oşiradi.",
     "content": {
-      "description1": "Ko'plab rivojlangan davlatlar (AQSh, Xitoy, Germaniya) quyosh energiyasidan keng foydalanmoqda. Masalan, Xitoy dunyodagi eng yirik quyosh fotoelektr stansiyalariga ega.",
-      "description2": "O'zbekistonda ham quyosh energiyasiga katta e'tibor berilmoqda,chunki mamlakatda quyoshli kunlar soni yiliga 300 kundan ortiq. Bu quyosh fotoelektr stansiyalarini rivojlantirish uchun katta imkoniyat yaratadi. O'zbekistonda quyosh energiyasidan kengroq foydalanish kelajakda elektr ta'minotini yaxshilash va energiya xarajatlarini kamaytirishga yordam beradi."
+      "description1": "Köplab rivojlangan davlatlar (AQŞ, Xitoy, Germaniya) quyoş energiyasidan keng foydalanmoqda. Masalan, Xitoy dunyodagi eng yirik quyoş fotoelektr stansiyalariga ega.",
+      "description2": "Özbekistonda ham quyoş energiyasiga katta e'tibor berilmoqda,çunki mamlakatda quyoşli kunlar soni yiliga 300 kundan ortiq. Bu quyoş fotoelektr stansiyalarini rivojlantiriş uçun katta imkoniyat yaratadi. Özbekistonda quyoş energiyasidan kengroq foydalaniş kelajakda elektr ta'minotini yaxşilaş va energiya xarajatlarini kamaytirişga yordam beradi."
     },
-    "systemTitle": "Quyosh fotoelektr stansiyalari 3 xil asosiy turga bo'linadi:",
+    "systemTitle": "Quyoş fotoelektr stansiyalari 3 xil asosiy turga bölinadi:",
     "system1": {
       "title": "On-grid tizim",
-      "description": "Elektr tarmog'iga ulangan tizim. Avvalo quyosh stansiyasi ishlab chiqargan elektr energiyasi ishlatiladi, tarmoqda uzilish bo'lsa tizim ham ishlashni to'xtatadi.",
+      "description": "Elektr tarmoğiga ulangan tizim. Avvalo quyoş stansiyasi işlab çiqargan elektr energiyasi işlatiladi, tarmoqda uziliş bölsa tizim ham işlaşni töxtatadi.",
       "technicalLabel": "Tarmoqqa ulangan",
-      "context": "Barqaror elektr tarmog'i mavjud obyektlar uchun",
-      "alt": "Tarmoqqa ulangan quyosh fotoelektr stansiyasi sxemasi"
+      "context": "Barqaror elektr tarmoği mavjud obyektlar uçun",
+      "alt": "Tarmoqqa ulangan quyoş fotoelektr stansiyasi sxemasi"
     },
     "system2": {
       "title": "Off-grid tizim",
-      "description": "Elektr tarmog'iga ulanmagan avtonom tizim. Energiya akkumulyatorlarda saqlanadi va bu yechim uzoq hududlar uchun qulay hisoblanadi.",
-      "technicalLabel": "Akkumulyatorli saqlash",
-      "context": "Uzoq hududlar va avtonom ta'minot uchun",
-      "alt": "Avtonom quyosh fotoelektr stansiyasi sxemasi"
+      "description": "Elektr tarmoğiga ulanmagan avtonom tizim. Energiya akkumulyatorlarda saqlanadi va bu yeçim uzoq hududlar uçun qulay hisoblanadi.",
+      "technicalLabel": "Akkumulyatorli saqlaş",
+      "context": "Uzoq hududlar va avtonom ta'minot uçun",
+      "alt": "Avtonom quyoş fotoelektr stansiyasi sxemasi"
     },
     "system3": {
       "title": "Hybrid tizim",
-      "description": "Tarmoq ulanishi va akkumulyatorli energiya to'plash tizimini birlashtirgan gibrid yechim bo'lib, yuqori moslashuvchanlik va ishonchlilikni ta'minlaydi.",
-      "technicalLabel": "Tarmoq + saqlash",
-      "context": "Moslashuvchan va ishonchli ekspluatatsiya uchun",
-      "alt": "Gibrid quyosh fotoelektr stansiyasi abstrakt sxemasi"
+      "description": "Tarmoq ulanişi va akkumulyatorli energiya töplaş tizimini birlaştirgan gibrid yeçim bölib, yuqori moslaşuvçanlik va işonçlilikni ta'minlaydi.",
+      "technicalLabel": "Tarmoq + saqlaş",
+      "context": "Moslaşuvçan va işonçli ekspluatatsiya uçun",
+      "alt": "Gibrid quyoş fotoelektr stansiyasi abstrakt sxemasi"
     },
-    "mapTitle": "“Yashil Energiya” QK MChJning mavjud QFESlari haqida ma'lumot",
-    "chartDescription": "“Yashil Energiya” MChJ 2023-yildan buyon O'zbekiston Respublikasi hududida joylashgan ijtimoiy soha obyektlariga QFES o'rnatish bilan shug'ullanib kelmoqda. Quyidagi diagrammada jamiyatga tegishli QFES larning umumiy quvvatini o'zgarishini ko'rishingiz mumkin.",
+    "mapTitle": "“Yashil Energiya” QK MÇJning mavjud QFESlari haqida ma'lumot",
+    "chartDescription": "“Yashil Energiya” MÇJ 2023-yildan buyon Özbekiston Respublikasi hududida joylaşgan ijtimoiy soha obyektlariga QFES örnatiş bilan şuğullanib kelmoqda. Quyidagi diagrammada jamiyatga tegişli QFES larning umumiy quvvatini özgarişini körişingiz mumkin.",
     "hero": {
-      "eyebrow": "Quyosh infratuzilmasi",
-      "title": "Quyosh fotoelektr stansiyalari",
-      "subtitle": "Barqaror va energiya samarador O'zbekiston uchun toza energetika infratuzilmasi.",
-      "primaryCta": "Yechimlarni ko'rish",
+      "eyebrow": "Quyoş infratuzilmasi",
+      "title": "Quyoş fotoelektr stansiyalari",
+      "subtitle": "Barqaror va energiya samarador Özbekiston uçun toza energetika infratuzilmasi.",
+      "primaryCta": "Yeçimlarni köriş",
       "secondaryCta": "Joriy holat",
       "visualTitle": "QFES infratuzilmasi",
-      "visualText": "Jamoat obyektlari uchun toza generatsiya"
+      "visualText": "Jamoat obyektlari uçun toza generatsiya"
     },
     "metrics": {
-      "label": "Quyosh fotoelektr stansiyalari ta'sir ko'rsatkichlari",
+      "label": "Quyoş fotoelektr stansiyalari ta'sir körsatkiçlari",
       "metric1": {
         "value": "300+",
-        "label": "Yiliga quyoshli kunlar",
-        "description": "O'zbekiston iqlimi quyosh energetikasini rivojlantirish uchun yuqori salohiyat yaratadi."
+        "label": "Yiliga quyoşli kunlar",
+        "description": "Özbekiston iqlimi quyoş energetikasini rivojlantiriş uçun yuqori salohiyat yaratadi."
       },
       "metric2": {
         "value": "3",
         "label": "QFES turlari",
-        "description": "Turli ekspluatatsiya holatlari uchun on-grid, off-grid va hybrid yechimlar."
+        "description": "Turli ekspluatatsiya holatlari uçun on-grid, off-grid va hybrid yeçimlar."
       },
       "metric3": {
         "value": "2023",
-        "label": "Investitsiya faoliyati boshlangan yil",
-        "description": "Yashil Energiya 2023-yildan buyon ijtimoiy va davlat obyektlaridagi quyosh fotoelektr stansiyalariga investitsiya kiritib kelmoqda."
+        "label": "Investitsiya faoliyati boşlangan yil",
+        "description": "Yashil Energiya 2023-yildan buyon ijtimoiy va davlat obyektlaridagi quyoş fotoelektr stansiyalariga investitsiya kiritib kelmoqda."
       },
       "metric4": {
         "value": "QFES portfeli",
         "label": "Portfeldagi QFES",
-        "description": "Yashil Energiya portfeliga tegishli quyosh fotoelektr stansiyalarining joriy soni."
+        "description": "Yashil Energiya portfeliga tegişli quyoş fotoelektr stansiyalarining joriy soni."
       }
     },
     "benefits": {
       "eyebrow": "Energiya samaradorligi",
-      "title": "Quyosh energetikasining afzalliklari",
-      "description": "Quyosh fotoelektr stansiyalari toza elektr energiyasi, xarajatlarni kamaytirish va barqaror jamoat infratuzilmasini rivojlantirishga xizmat qiladi.",
+      "title": "Quyoş energetikasining afzalliklari",
+      "description": "Quyoş fotoelektr stansiyalari toza elektr energiyasi, xarajatlarni kamaytiriş va barqaror jamoat infratuzilmasini rivojlantirişga xizmat qiladi.",
       "benefit1": {
         "title": "Ekologik toza",
-        "description": "Quyosh generatsiyasi toza elektr energiyasini ishlab chiqarishga va atrof-muhitga ta'sirni kamaytirishga yordam beradi."
+        "description": "Quyoş generatsiyasi toza elektr energiyasini işlab çiqarişga va atrof-muhitga ta'sirni kamaytirişga yordam beradi."
       },
       "benefit2": {
-        "title": "Qazib olinadigan yoqilg'iga qaramlikni kamaytiradi",
-        "description": "Qayta tiklanuvchi generatsiya energiya manbalarini diversifikatsiya qiladi va neft hamda gazga qaramlikni pasaytiradi."
+        "title": "Qazib olinadigan yoqilğiga qaramlikni kamaytiradi",
+        "description": "Qayta tiklanuvçi generatsiya energiya manbalarini diversifikatsiya qiladi va neft hamda gazga qaramlikni pasaytiradi."
       },
       "benefit3": {
         "title": "Elektr energiyasi xarajatlarini kamaytiradi",
-        "description": "Mahalliy quyosh generatsiyasi obyektlar uchun uzoq muddatli iqtisodiy samaradorlikni oshiradi."
+        "description": "Mahalliy quyoş generatsiyasi obyektlar uçun uzoq muddatli iqtisodiy samaradorlikni oşiradi."
       },
       "benefit4": {
-        "title": "Energiya samaradorligini oshiradi",
-        "description": "Zamonaviy quyosh infratuzilmasi energiyadan oqilona va barqaror foydalanishni qo'llab-quvvatlaydi."
+        "title": "Energiya samaradorligini oşiradi",
+        "description": "Zamonaviy quyoş infratuzilmasi energiyadan oqilona va barqaror foydalanişni qöllab-quvvatlaydi."
       }
     },
     "potential": {
-      "eyebrow": "O'zbekistonning quyosh salohiyati",
-      "title": "300 dan ortiq quyoshli kun strategik ustunlik yaratadi",
-      "description": "O'zbekistonda yiliga 300 dan ortiq quyoshli kun mavjud bo'lib, quyosh energetikasi energiya samaradorligi va barqaror rivojlanishning eng istiqbolli yo'nalishlaridan biridir.",
+      "eyebrow": "Özbekistonning quyoş salohiyati",
+      "title": "300 dan ortiq quyoşli kun strategik ustunlik yaratadi",
+      "description": "Özbekistonda yiliga 300 dan ortiq quyoşli kun mavjud bölib, quyoş energetikasi energiya samaradorligi va barqaror rivojlanişning eng istiqbolli yönalişlaridan biridir.",
       "badgeValue": "300+",
-      "badgeLabel": "yiliga quyoshli kun"
+      "badgeLabel": "yiliga quyoşli kun"
     },
     "systems": {
       "eyebrow": "QFES turlari",
-      "title": "Turli ekspluatatsiya modellariga mos quyosh tizimlari",
-      "description": "On-grid, off-grid va hybrid tizimlari har bir obyektning texnik sharoitiga mos quyosh infratuzilmasini tanlash imkonini beradi.",
+      "title": "Turli ekspluatatsiya modellariga mos quyoş tizimlari",
+      "description": "On-grid, off-grid va hybrid tizimlari har bir obyektning texnik şaroitiga mos quyoş infratuzilmasini tanlaş imkonini beradi.",
       "learnMore": "Batafsil"
     },
     "status": {
       "eyebrow": "Joriy QFES holati",
-      "title": "O'zbekiston bo'ylab quyosh infratuzilmasi rivojlanmoqda",
-      "description": "“Yashil Energiya” QK MChJ 2023-yildan buyon O'zbekiston Respublikasi hududidagi ijtimoiy va davlat obyektlarida quyosh fotoelektr stansiyalariga investitsiya kiritib kelmoqda. Ushbu bo'lim kompaniyaning quyosh infratuzilmasi va operatsion yo'nalishi rivojlanishini aks ettiradi.",
-      "cardLabel": "Operatsion yo'nalish",
-      "cardTitle": "Ijtimoiy va davlat obyektlari uchun quyosh infratuzilmasi",
+      "title": "Özbekiston böylab quyoş infratuzilmasi rivojlanmoqda",
+      "description": "“Yashil Energiya” QK MÇJ 2023-yildan buyon Özbekiston Respublikasi hududidagi ijtimoiy va davlat obyektlarida quyoş fotoelektr stansiyalariga investitsiya kiritib kelmoqda. Uşbu bölim kompaniyaning quyoş infratuzilmasi va operatsion yönalişi rivojlanişini aks ettiradi.",
+      "cardLabel": "Operatsion yönaliş",
+      "cardTitle": "Ijtimoiy va davlat obyektlari uçun quyoş infratuzilmasi",
       "capacityLabel": "2025-yilda kuzatilgan umumiy quvvat",
       "sinceValue": "2023",
-      "sinceLabel": "Investitsiya faoliyati boshlangan yil",
-      "chartTitle": "Yillar bo'yicha quvvat o'sishi",
+      "sinceLabel": "Investitsiya faoliyati boşlangan yil",
+      "chartTitle": "Yillar böyiça quvvat ösişi",
       "mapTitle": "QFES geografiyasi"
     },
     "cta": {
-      "eyebrow": "Toza energiyaga o'tish",
+      "eyebrow": "Toza energiyaga ötiş",
       "title": "Jamoat infratuzilmasini toza energiya bilan ta'minlaymiz",
-      "text": "Yashil Energiya uzoq muddatli energiya samaradorligi, barqarorlik va ishonchli ekspluatatsiyani qo'llab-quvvatlovchi quyosh infratuzilmasini rivojlantiradi.",
-      "button": "Bog'lanish",
-      "calculatorButton": "Bepul hisoblab ko'rish"
+      "text": "Yashil Energiya uzoq muddatli energiya samaradorligi, barqarorlik va işonçli ekspluatatsiyani qöllab-quvvatlovçi quyoş infratuzilmasini rivojlantiradi.",
+      "button": "Boğlaniş",
+      "calculatorButton": "Bepul hisoblab köriş"
     },
     "chartLabel": "Umumiy quvvat",
     "chartLabelUnit": "kVt",
     "chartYearLabel": "Yillar",
     "chartLabel1": "Obyektlar soni",
-    "region1": "Toshkent shahri",
-    "region2": "Toshkent viloyati",
+    "region1": "Toşkent şahri",
+    "region2": "Toşkent viloyati",
     "region3": "Andijon viloyati",
     "region4": "Buxoro viloyati",
-    "region5": "Farg'ona viloyati",
+    "region5": "Farğona viloyati",
     "region6": "Jizzax viloyati",
     "region7": "Namangan viloyati",
     "region8": "Navoiy viloyati",
-    "region9": "Qashqadaryo viloyati",
-    "region10": "Qoraqalpog'iston Respublikasi",
+    "region9": "Qaşqadaryo viloyati",
+    "region10": "Qoraqalpoğiston Respublikasi",
     "region11": "Samarqand viloyati",
     "region12": "Sirdaryo viloyati",
     "region13": "Surxondaryo viloyati",
@@ -308,54 +308,54 @@
     "seoSections": [
       {
         "id": "price",
-        "title": "Quyosh fotoelektr stansiyasi narxi: Yashil Energiya bilan bu qanday ishlaydi",
+        "title": "Quyoş fotoelektr stansiyasi narxi: Yashil Energiya bilan bu qanday işlaydi",
         "body": [
           {
             "type": "p",
-            "text": "Yashil Energiya bilan ishlaganda siz quyosh fotoelektr stansiyasini sotib olmaysiz. Stansiyani loyihalash, uskunalarni xarid qilish, qurish va o'rnatish xarajatlarini kompaniya to'liq o'z zimmasiga oladi. Shu sababli sizdan boshlang'ich sarmoya, oldindan to'lov yoki kredit talab qilinmaydi."
+            "text": "Yashil Energiya bilan işlaganda siz quyoş fotoelektr stansiyasini sotib olmaysiz. Stansiyani loyihalaş, uskunalarni xarid qiliş, quriş va örnatiş xarajatlarini kompaniya töliq öz zimmasiga oladi. Şu sababli sizdan boşlanğiç sarmoya, oldindan tölov yoki kredit talab qilinmaydi."
           },
           {
             "type": "p",
-            "text": "Siz faqat stansiya ishlab chiqargan va obyektingiz haqiqatda foydalangan elektr energiyasi uchun to'laysiz. Bir kilovatt-soatning narxi tarmoq tarifidan arzon bo'ladi va shartnomada tarifga bog'lab belgilanadi. Davlat tarifi o'zgarsa, shartnomadagi narx ham avtomatik qayta hisoblanadi — shartnomani qayta imzolash shart emas. Shuning uchun tarif oshgan sari tarmoq elektri bilan quyosh elektri o'rtasidagi farq so'mda kattalashib boradi."
+            "text": "Siz faqat stansiya işlab çiqargan va obyektingiz haqiqatda foydalangan elektr energiyasi uçun tölaysiz. Bir kilovatt-soatning narxi tarmoq tarifidan arzon böladi va şartnomada tarifga boğlab belgilanadi. Davlat tarifi özgarsa, şartnomadagi narx ham avtomatik qayta hisoblanadi — şartnomani qayta imzolaş şart emas. Şuning uçun tarif oşgan sari tarmoq elektri bilan quyoş elektri örtasidagi farq sömda kattalaşib boradi."
           },
           {
             "type": "p",
-            "text": "Hisob-kitob hisoblagichning haqiqiy ko'rsatkichi asosida olib boriladi. Har bir stansiya ASKUE — elektr energiyasini avtomatlashtirilgan tijorat hisobi tizimiga ulanadi: ko'rsatkichlar avtomatik uzatiladi, taxminiy hisob bo'lmaydi."
+            "text": "Hisob-kitob hisoblagiçning haqiqiy körsatkiçi asosida olib boriladi. Har bir stansiya ASKUE — elektr energiyasini avtomatlaştirilgan tijorat hisobi tizimiga ulanadi: körsatkiçlar avtomatik uzatiladi, taxminiy hisob bölmaydi."
           },
           {
             "type": "p",
-            "text": "Tejash hajmi nimaga bog'liq? Birinchidan, stansiya quvvatiga — u tom yoki maydonning hajmiga qarab belgilanadi. Ikkinchidan, obyektning elektr iste'moliga: kunduzi qancha ko'p energiya sarflansa, stansiya shuncha katta ulushni qoplaydi. Uchinchidan, joylashuv, tomning qiyaligi va soya tushishiga — bular yillik ishlab chiqarishga ta'sir qiladi."
+            "text": "Tejaş hajmi nimaga boğliq? Birinçidan, stansiya quvvatiga — u tom yoki maydonning hajmiga qarab belgilanadi. Ikkinçidan, obyektning elektr iste'moliga: kunduzi qança köp energiya sarflansa, stansiya şunça katta uluşni qoplaydi. Uçinçidan, joylaşuv, tomning qiyaligi va soya tuşişiga — bular yillik işlab çiqarişga ta'sir qiladi."
           },
           {
             "type": "p",
-            "text": "Obyektingiz uchun aniq hisob-kitobni mutaxassislarimiz bepul tayyorlab beradi. Saytdagi kalkulyatordan boshlang yoki ariza qoldiring."
+            "text": "Obyektingiz uçun aniq hisob-kitobni mutaxassislarimiz bepul tayyorlab beradi. Saytdagi kalkulyatordan boşlang yoki ariza qoldiring."
           }
         ]
       },
       {
         "id": "process",
-        "title": "Ish tartibi: arizadan ishlab turgan stansiyagacha",
+        "title": "Iş tartibi: arizadan işlab turgan stansiyagaça",
         "body": [
           {
             "type": "p",
-            "text": "Stansiyani o'rnatish bir necha bosqichdan iborat va har bir bosqichni Yashil Energiya mutaxassislari olib boradi."
+            "text": "Stansiyani örnatiş bir neça bosqiçdan iborat va har bir bosqiçni Yashil Energiya mutaxassislari olib boradi."
           },
           {
             "type": "steps",
             "items": [
-              "Ariza. Saytdagi forma orqali yoki telefon qilib murojaat qoldirasiz. Obyekt manzili va oylik elektr iste'moli haqida qisqacha ma'lumot bersangiz, ish tezroq boshlanadi.",
-              "Obyektni ko'rish. Mutaxassislarimiz obyektga chiqib, tom yoki maydon holatini, uning hajmini, soya tushishini va elektr tarmog'iga ulanish imkoniyatini o'rganadi.",
-              "Hisob-kitob va taklif. Olingan ma'lumotlar asosida stansiya quvvati va siz uchun tejash hisoblanadi. Hisob-kitob bepul.",
-              "Shartnoma. Tomonlar elektr energiyasini sotib olish shartnomasini (PPA) imzolaydi. Unda narx, hisob-kitob tartibi va xizmat ko'rsatish shartlari belgilanadi. Davlat tashkilotlari bilan shartnomalar qonunchilikda belgilangan tartibda — g'aznachilikda ro'yxatdan o'tkazish va davlat xaridlari tartib-taomillari orqali rasmiylashtiriladi.",
-              "Loyihalash va ruxsatnomalar. Kompaniya loyihani ishlab chiqadi, texnik shartlarni oladi va zarur kelishuvlarni rasmiylashtiradi.",
-              "Qurilish va montaj. Panellar, invertorlar va hisob tizimi o'rnatiladi. Barcha ishlar kompaniya hisobidan bajariladi.",
-              "Ishga tushirish. Stansiya obyektning elektr tizimiga ulanadi va ASKUE orqali onlayn nazoratga olinadi.",
-              "Yigirma yillik xizmat. Shartnoma davomida panellarni tozalash, texnik ko'rik, zarur bo'lsa uskunalarni almashtirish va onlayn monitoring kompaniya zimmasida bo'ladi."
+              "Ariza. Saytdagi forma orqali yoki telefon qilib murojaat qoldirasiz. Obyekt manzili va oylik elektr iste'moli haqida qisqaça ma'lumot bersangiz, iş tezroq boşlanadi.",
+              "Obyektni köriş. Mutaxassislarimiz obyektga çiqib, tom yoki maydon holatini, uning hajmini, soya tuşişini va elektr tarmoğiga ulaniş imkoniyatini örganadi.",
+              "Hisob-kitob va taklif. Olingan ma'lumotlar asosida stansiya quvvati va siz uçun tejaş hisoblanadi. Hisob-kitob bepul.",
+              "Şartnoma. Tomonlar elektr energiyasini sotib oliş şartnomasini (PPA) imzolaydi. Unda narx, hisob-kitob tartibi va xizmat körsatiş şartlari belgilanadi. Davlat taşkilotlari bilan şartnomalar qonunçilikda belgilangan tartibda — ğaznaçilikda röyxatdan ötkaziş va davlat xaridlari tartib-taomillari orqali rasmiylaştiriladi.",
+              "Loyihalaş va ruxsatnomalar. Kompaniya loyihani işlab çiqadi, texnik şartlarni oladi va zarur kelişuvlarni rasmiylaştiradi.",
+              "Quriliş va montaj. Panellar, invertorlar va hisob tizimi örnatiladi. Barça işlar kompaniya hisobidan bajariladi.",
+              "Işga tuşiriş. Stansiya obyektning elektr tizimiga ulanadi va ASKUE orqali onlayn nazoratga olinadi.",
+              "Yigirma yillik xizmat. Şartnoma davomida panellarni tozalaş, texnik körik, zarur bölsa uskunalarni almaştiriş va onlayn monitoring kompaniya zimmasida böladi."
             ]
           },
           {
             "type": "p",
-            "text": "Loyiha muddatlari obyektning xususiyatlari va ruxsatnomalarni olish tartibiga bog'liq, shuning uchun ular har bir obyekt uchun alohida belgilanadi."
+            "text": "Loyiha muddatlari obyektning xususiyatlari va ruxsatnomalarni oliş tartibiga boğliq, şuning uçun ular har bir obyekt uçun alohida belgilanadi."
           }
         ]
       },
@@ -365,96 +365,96 @@
         "body": [
           {
             "type": "p",
-            "text": "Sarmoyasiz. Stansiya kompaniya hisobidan quriladi. Sizda uskuna va montaj uchun xarajat bo'lmaydi — faqat kamaygan elektr hisobi qoladi."
+            "text": "Sarmoyasiz. Stansiya kompaniya hisobidan quriladi. Sizda uskuna va montaj uçun xarajat bölmaydi — faqat kamaygan elektr hisobi qoladi."
           },
           {
             "type": "p",
-            "text": "Tarmoq tarifidan arzon. Shartnomadagi narx davlat tarifidan past va unga bog'langan, shuning uchun tarif oshganda ham foyda saqlanib qoladi."
+            "text": "Tarmoq tarifidan arzon. Şartnomadagi narx davlat tarifidan past va unga boğlangan, şuning uçun tarif oşganda ham foyda saqlanib qoladi."
           },
           {
             "type": "p",
-            "text": "Faqat haqiqiy iste'mol uchun to'lov. Hisob-kitob taqdimotdagi va'dalar bo'yicha emas, hisoblagich ko'rsatkichi bo'yicha olib boriladi."
+            "text": "Faqat haqiqiy iste'mol uçun tölov. Hisob-kitob taqdimotdagi va'dalar böyiça emas, hisoblagiç körsatkiçi böyiça olib boriladi."
           },
           {
             "type": "p",
-            "text": "Yigirma yillik xizmat. Panellarni tozalash, texnik ko'rik va uskunalarni almashtirish butun shartnoma davomida kompaniya zimmasida, alohida to'lovsiz."
+            "text": "Yigirma yillik xizmat. Panellarni tozalaş, texnik körik va uskunalarni almaştiriş butun şartnoma davomida kompaniya zimmasida, alohida tölovsiz."
           },
           {
             "type": "p",
-            "text": "ASKUE orqali onlayn nazorat. Har bir stansiyaning ishi nazorat xonasida real vaqtda ko'rinib turadi. Biror nosozlik bo'lsa, buni darhol bilamiz."
+            "text": "ASKUE orqali onlayn nazorat. Har bir stansiyaning işi nazorat xonasida real vaqtda körinib turadi. Biror nosozlik bölsa, buni darhol bilamiz."
           },
           {
             "type": "p",
-            "text": "Montajdan keyin ketib qolmaymiz. Kompaniya faqat stansiya ishlab chiqargan energiyadan daromad ko'radi, shuning uchun stansiyaning har kuni to'liq quvvatda ishlashi avvalo bizga kerak."
+            "text": "Montajdan keyin ketib qolmaymiz. Kompaniya faqat stansiya işlab çiqargan energiyadan daromad köradi, şuning uçun stansiyaning har kuni töliq quvvatda işlaşi avvalo bizga kerak."
           },
           {
             "type": "p",
-            "text": "Xalqaro tajriba. Yashil Energiya — BAAning Global South Utilities (GSU) kompaniyasi ishtirokidagi qo'shma korxona. GSU rivojlanayotgan bozorlarda yirik quyosh energetikasi loyihalarini amalga oshiradi."
+            "text": "Xalqaro tajriba. Yashil Energiya — BAAning Global South Utilities (GSU) kompaniyasi iştirokidagi qöşma korxona. GSU rivojlanayotgan bozorlarda yirik quyoş energetikasi loyihalarini amalga oşiradi."
           }
         ]
       },
       {
         "id": "cases",
-        "title": "Yashil Energiya stansiyalari qayerlarda ishlayapti",
+        "title": "Yashil Energiya stansiyalari qayerlarda işlayapti",
         "body": [
           {
             "type": "p",
-            "text": "Yashil Energiya stansiyalari bugun O'zbekistonning turli hududlarida — ijtimoiy obyektlarda, davlat muassasalarida va korxonalarda ishlab turibdi. Masalan, Toshkentdagi ijtimoiy soha obyektlaridan birining tomida quvvati 400 kVt bo'lgan stansiya ishlayapti: uni kompaniya o'z hisobidan qurgan, obyektning o'zi esa buning uchun bir so'm ham sarflamagan."
+            "text": "Yashil Energiya stansiyalari bugun Özbekistonning turli hududlarida — ijtimoiy obyektlarda, davlat muassasalarida va korxonalarda işlab turibdi. Masalan, Toşkentdagi ijtimoiy soha obyektlaridan birining tomida quvvati 400 kVt bölgan stansiya işlayapti: uni kompaniya öz hisobidan qurgan, obyektning özi esa buning uçun bir söm ham sarflamagan."
           },
           {
             "type": "p",
-            "text": "Amalga oshirilgan barcha obyektlar bilan saytning obyektlar bo'limida tanishishingiz mumkin."
+            "text": "Amalga oşirilgan barça obyektlar bilan saytning obyektlar bölimida tanişişingiz mumkin."
           }
         ]
       },
       {
         "id": "faq",
-        "title": "Ko'p beriladigan savollar",
+        "title": "Köp beriladigan savollar",
         "body": [
           {
             "type": "qa",
-            "q": "Stansiya kimga tegishli bo'ladi?",
-            "a": "Shartnoma davomida stansiya Yashil Energiya mulki hisoblanadi. Shuning uchun uni qurish, ta'mirlash va unga xizmat ko'rsatish ham kompaniya zimmasida."
+            "q": "Stansiya kimga tegişli böladi?",
+            "a": "Şartnoma davomida stansiya Yashil Energiya mulki hisoblanadi. Şuning uçun uni quriş, ta'mirlaş va unga xizmat körsatiş ham kompaniya zimmasida."
           },
           {
             "type": "qa",
-            "q": "Oldindan biror narsa to'lashim kerakmi?",
-            "a": "Yo'q. Siz uskunaga ham, montajga ham mablag' sarflamaysiz. Oldindan to'lov va kredit talab qilinmaydi."
+            "q": "Oldindan biror narsa tölaşim kerakmi?",
+            "a": "Yöq. Siz uskunaga ham, montajga ham mablağ sarflamaysiz. Oldindan tölov va kredit talab qilinmaydi."
           },
           {
             "type": "qa",
-            "q": "Aynan nima uchun to'layman?",
-            "a": "Faqat stansiya ishlab chiqargan va obyektingiz haqiqatda foydalangan elektr energiyasi uchun. Narx tarmoq tarifidan arzon, hisob-kitob hisoblagich ko'rsatkichi bo'yicha olib boriladi."
+            "q": "Aynan nima uçun tölayman?",
+            "a": "Faqat stansiya işlab çiqargan va obyektingiz haqiqatda foydalangan elektr energiyasi uçun. Narx tarmoq tarifidan arzon, hisob-kitob hisoblagiç körsatkiçi böyiça olib boriladi."
           },
           {
             "type": "qa",
-            "q": "Kechasi va bulutli kunlarda-chi?",
-            "a": "Stansiya kunduzi, quyosh nuri bor paytda energiya ishlab chiqaradi. Kechasi obyekt avvalgidek tarmoqdan elektr oladi. Shuning uchun stansiya avvalo iste'molning kunduzgi qismini qoplaydi."
+            "q": "Keçasi va bulutli kunlarda-çi?",
+            "a": "Stansiya kunduzi, quyoş nuri bor paytda energiya işlab çiqaradi. Keçasi obyekt avvalgidek tarmoqdan elektr oladi. Şuning uçun stansiya avvalo iste'molning kunduzgi qismini qoplaydi."
           },
           {
             "type": "qa",
             "q": "Panellarni kim tozalaydi va ta'mirlaydi?",
-            "a": "Kompaniya. Shartnomaning yigirma yili davomida panellarni tozalash, texnik ko'rik, uskunalarni almashtirish va onlayn monitoring Yashil Energiya zimmasida. Buning uchun alohida to'lov yo'q."
+            "a": "Kompaniya. Şartnomaning yigirma yili davomida panellarni tozalaş, texnik körik, uskunalarni almaştiriş va onlayn monitoring Yashil Energiya zimmasida. Buning uçun alohida tölov yöq."
           },
           {
             "type": "qa",
-            "q": "Qancha tejay olaman?",
-            "a": "Bu stansiya quvvatiga va obyektingiz kunduzi qancha energiya sarflashiga bog'liq. Mutaxassislarimiz obyektingiz uchun bepul hisob-kitob tayyorlab beradi."
+            "q": "Qança tejay olaman?",
+            "a": "Bu stansiya quvvatiga va obyektingiz kunduzi qança energiya sarflaşiga boğliq. Mutaxassislarimiz obyektingiz uçun bepul hisob-kitob tayyorlab beradi."
           },
           {
             "type": "qa",
-            "q": "Kimlar ariza qoldirishi mumkin?",
-            "a": "Yashil Energiya yuridik shaxslar bilan ishlaydi: korxonalar, savdo obyektlari, fermer xo'jaliklari, shuningdek davlat va ijtimoiy muassasalar — maktablar, kollejlar, shifoxonalar."
+            "q": "Kimlar ariza qoldirişi mumkin?",
+            "a": "Yashil Energiya yuridik şaxslar bilan işlaydi: korxonalar, savdo obyektlari, fermer xöjaliklari, şuningdek davlat va ijtimoiy muassasalar — maktablar, kollejlar, şifoxonalar."
           },
           {
             "type": "qa",
-            "q": "Tarif oshsa nima bo'ladi?",
-            "a": "Shartnomadagi narx tarifga bog'langan va avtomatik qayta hisoblanadi. U baribir tarmoq tarifidan arzonligicha qoladi, tarif oshgan sari esa so'mdagi farq kattalashadi."
+            "q": "Tarif oşsa nima böladi?",
+            "a": "Şartnomadagi narx tarifga boğlangan va avtomatik qayta hisoblanadi. U baribir tarmoq tarifidan arzonligiça qoladi, tarif oşgan sari esa sömdagi farq kattalaşadi."
           }
         ]
       }
     ],
-    "calculatorCapacityCta": "Stansiya quvvatini hisoblash"
+    "calculatorCapacityCta": "Stansiya quvvatini hisoblaş"
   },
   "MicroGesPage": {
     "heroTitle": "Mikro GES",
@@ -462,71 +462,71 @@
       "label": "Mikro GES sahifasi navigatsiyasi"
     },
     "hero": {
-      "eyebrow": "Kichik gidroenergetika",
-      "title": "Barqaror energetika uchun suv kuchi",
-      "subtitle": "Yashil Energiya O'zbekiston suv resurslari salohiyatidan foydalanib kichik va mikro gidroelektr stansiyalari loyihalarini rivojlantiradi. Yo'nalish muhandislik loyihalash, qurilish, ishga tushirish va obyektlarga keyingi texnik xizmat ko'rsatishni birlashtiradi.",
-      "primaryCta": "Bog'lanish",
-      "secondaryCta": "Mikro GES qanday ishlaydi",
-      "imageAlt": "Suv kanali va gidrotexnik inshootga ega kichik gidroelektr stansiyasi",
+      "eyebrow": "Kiçik gidroenergetika",
+      "title": "Barqaror energetika uçun suv kuçi",
+      "subtitle": "Yashil Energiya Özbekiston suv resurslari salohiyatidan foydalanib kiçik va mikro gidroelektr stansiyalari loyihalarini rivojlantiradi. Yönaliş muhandislik loyihalaş, quriliş, işga tuşiriş va obyektlarga keyingi texnik xizmat körsatişni birlaştiradi.",
+      "primaryCta": "Boğlaniş",
+      "secondaryCta": "Mikro GES qanday işlaydi",
+      "imageAlt": "Suv kanali va gidrotexnik inşootga ega kiçik gidroelektr stansiyasi",
       "visualTitle": "Suv oqimidan energiyaga",
-      "visualText": "Mahalliy elektr ta'minoti uchun ixcham generatsiya"
+      "visualText": "Mahalliy elektr ta'minoti uçun ixçam generatsiya"
     },
     "metrics": {
-      "label": "Mikro GES yo'nalishining asosiy ko'rsatkichlari",
+      "label": "Mikro GES yönalişining asosiy körsatkiçlari",
       "capacityRange": {
         "value": "5–500 kVt",
         "label": "Mikro GES quvvat diapazoni",
-        "description": "Joriy sahifa kontentida tasdiqlangan kichik obyektlar diapazoni."
+        "description": "Joriy sahifa kontentida tasdiqlangan kiçik obyektlar diapazoni."
       },
       "projectPower": {
         "value": "270 kVt",
         "label": "Mikro GES-1 loyiha quvvati",
-        "description": "Margunenkova kanalidagi loyiha uchun ko'rsatilgan o'rnatilgan quvvat."
+        "description": "Margunenkova kanalidagi loyiha uçun körsatilgan örnatilgan quvvat."
       },
       "serviceDirections": {
         "value": "4",
-        "label": "Xizmat yo'nalishlari",
-        "description": "Loyihalash, qurilish, ishga tushirish va texnik xizmat."
+        "label": "Xizmat yönalişlari",
+        "description": "Loyihalaş, quriliş, işga tuşiriş va texnik xizmat."
       },
       "legalBasis": {
         "value": "PQ-129",
         "label": "Normativ asos",
-        "description": "O'zbekiston Respublikasi Prezidentining 2025-yil 28-martdagi qarori."
+        "description": "Özbekiston Respublikasi Prezidentining 2025-yil 28-martdagi qarori."
       }
     },
     "benefits": {
-      "eyebrow": "Yo'nalish afzalliklari",
-      "title": "Kichik gidroenergetikaning afzalliklari",
-      "description": "Kichik gidroelektr stansiyalari mahalliy suv resurslaridan foydalanib, elektr ishlab chiqarish vaqtida yoqilg'i yoqmasdan barqaror generatsiyani qo'llab-quvvatlaydi.",
+      "eyebrow": "Yönaliş afzalliklari",
+      "title": "Kiçik gidroenergetikaning afzalliklari",
+      "description": "Kiçik gidroelektr stansiyalari mahalliy suv resurslaridan foydalanib, elektr işlab çiqariş vaqtida yoqilği yoqmasdan barqaror generatsiyani qöllab-quvvatlaydi.",
       "stableGeneration": {
         "title": "Barqaror generatsiya",
-        "description": "Gidrotexnik uzel to'g'ri loyihalanganda suv oqimi nisbatan prognoz qilinadigan ishlab chiqarishni ta'minlaydi."
+        "description": "Gidrotexnik uzel töğri loyihalanganda suv oqimi nisbatan prognoz qilinadigan işlab çiqarişni ta'minlaydi."
       },
       "renewableWater": {
-        "title": "Qayta tiklanuvchi suv resursi",
-        "description": "Loyihalar suv oqimi energiyasidan foydalanadi va mavjud suv infratuzilmasi samaradorligini oshirishga yordam beradi."
+        "title": "Qayta tiklanuvçi suv resursi",
+        "description": "Loyihalar suv oqimi energiyasidan foydalanadi va mavjud suv infratuzilmasi samaradorligini oşirişga yordam beradi."
       },
       "remoteSupply": {
-        "title": "Uzoq hududlarni qo'llab-quvvatlash",
-        "description": "Mikro GES mahalliy generatsiya muhim bo'lgan qishloq va uzoq hududlarda elektr ta'minotini to'ldirishi mumkin."
+        "title": "Uzoq hududlarni qöllab-quvvatlaş",
+        "description": "Mikro GES mahalliy generatsiya muhim bölgan qişloq va uzoq hududlarda elektr ta'minotini töldirişi mumkin."
       },
       "lowMaintenance": {
         "title": "Uzoq xizmat muddati",
-        "description": "Sifatli qurilish va muntazam xizmat ko'rsatish bunday obyektlarning uzoq muddat ishlashiga xizmat qiladi."
+        "description": "Sifatli quriliş va muntazam xizmat körsatiş bunday obyektlarning uzoq muddat işlaşiga xizmat qiladi."
       }
     },
     "process": {
-      "eyebrow": "Ishlash prinsipi",
-      "title": "Mikro GES qanday ishlaydi",
-      "description": "Sxema energiyaning asosiy yo'lini ko'rsatadi: suv oqimidan iste'molchi yoki tarmoqqa elektr uzatishgacha.",
-      "ariaLabel": "Mikro GES ishlash ketma-ketligi",
+      "eyebrow": "Işlaş prinsipi",
+      "title": "Mikro GES qanday işlaydi",
+      "description": "Sxema energiyaning asosiy yölini körsatadi: suv oqimidan iste'molçi yoki tarmoqqa elektr uzatişgaça.",
+      "ariaLabel": "Mikro GES işlaş ketma-ketligi",
       "waterFlow": {
         "title": "Suv oqimi",
-        "description": "Kanal yoki suv oqimidan kelgan suv gidrotexnik uzelga yo'naltiriladi."
+        "description": "Kanal yoki suv oqimidan kelgan suv gidrotexnik uzelga yönaltiriladi."
       },
       "hydroNode": {
         "title": "Gidrotexnik uzel",
-        "description": "Inshoot suv berilishini barqarorlashtirib, oqimni turbinaga tayyorlaydi."
+        "description": "Inşoot suv berilişini barqarorlaştirib, oqimni turbinaga tayyorlaydi."
       },
       "turbine": {
         "title": "Turbina",
@@ -534,75 +534,75 @@
       },
       "generator": {
         "title": "Generator",
-        "description": "Mexanik aylanish elektr energiyasiga aylantiriladi."
+        "description": "Mexanik aylaniş elektr energiyasiga aylantiriladi."
       },
       "delivery": {
-        "title": "Elektr uzatish",
-        "description": "Elektr energiyasi iste'molchiga yoki elektr tarmog'iga uzatiladi."
+        "title": "Elektr uzatiş",
+        "description": "Elektr energiyasi iste'molçiga yoki elektr tarmoğiga uzatiladi."
       }
     },
     "services": {
       "eyebrow": "Loyiha hayotiy sikli",
-      "title": "Mikro GES bo'yicha xizmatlar",
-      "description": "Yashil Energiya loyihani muhandislik ishlab chiqish bosqichidan ekspluatatsiya va texnik xizmatgacha kuzatib boradi.",
+      "title": "Mikro GES böyiça xizmatlar",
+      "description": "Yashil Energiya loyihani muhandislik işlab çiqiş bosqiçidan ekspluatatsiya va texnik xizmatgaça kuzatib boradi.",
       "design": {
-        "title": "Tizimlarni loyihalash",
-        "description": "Obyekt sharoitlarini hisobga olgan holda gidrotexnik va energetik yechimlarni ishlab chiqish."
+        "title": "Tizimlarni loyihalaş",
+        "description": "Obyekt şaroitlarini hisobga olgan holda gidrotexnik va energetik yeçimlarni işlab çiqiş."
       },
       "construction": {
-        "title": "Kalit topshirish qurilishi",
-        "description": "Mikro GESni tayyor muhandislik obyekti sifatida qurishni tashkil qilish."
+        "title": "Kalit topşiriş qurilişi",
+        "description": "Mikro GESni tayyor muhandislik obyekti sifatida qurişni taşkil qiliş."
       },
       "commissioning": {
-        "title": "Montaj va ishga tushirish",
-        "description": "Uskunalarni o'rnatish, tizimlarni tekshirish va obyektni ekspluatatsiyaga tayyorlash."
+        "title": "Montaj va işga tuşiriş",
+        "description": "Uskunalarni örnatiş, tizimlarni tekşiriş va obyektni ekspluatatsiyaga tayyorlaş."
       },
       "operation": {
         "title": "Monitoring va xizmat",
-        "description": "Ishlashni nazorat qilish, ekspluatatsion kuzatuv va texnik xizmat ko'rsatish."
+        "description": "Işlaşni nazorat qiliş, ekspluatatsion kuzatuv va texnik xizmat körsatiş."
       }
     },
     "business": {
       "eyebrow": "Hamkorlik modeli",
-      "title": "Auksiondan iste'molchigacha",
-      "description": "Sxema tariflar yoki moliyaviy shartlarni qo'shmasdan mavjud ishtirokchilar mantiqini saqlaydi.",
+      "title": "Auksiondan iste'molçigaça",
+      "description": "Sxema tariflar yoki moliyaviy şartlarni qöşmasdan mavjud iştirokçilar mantiqini saqlaydi.",
       "ariaLabel": "Mikro GES biznes modeli",
       "auctionWinner": {
-        "title": "Auksion g'olibi",
-        "description": "Loyihani amalga oshirish huquqini olgan ishtirokchi."
+        "title": "Auksion ğolibi",
+        "description": "Loyihani amalga oşiriş huquqini olgan iştirokçi."
       },
       "construction": {
-        "title": "Qurilish yoki ekspluatatsiya",
-        "description": "Gidroenergetika obyektini tayyorlash va ishga tushirish."
+        "title": "Quriliş yoki ekspluatatsiya",
+        "description": "Gidroenergetika obyektini tayyorlaş va işga tuşiriş."
       },
       "generation": {
-        "title": "Elektr energiyasi ishlab chiqarish",
-        "description": "Mikro GES suv oqimi hisobiga elektr energiyasi ishlab chiqaradi."
+        "title": "Elektr energiyasi işlab çiqariş",
+        "description": "Mikro GES suv oqimi hisobiga elektr energiyasi işlab çiqaradi."
       },
       "energosavdo": {
         "title": "“HET” AJ / Energosavdo",
-        "description": "Ishlab chiqarilgan elektr energiyasini xarid qilish sxemasidagi mavjud ishtirokchi."
+        "description": "Işlab çiqarilgan elektr energiyasini xarid qiliş sxemasidagi mavjud iştirokçi."
       },
       "consumer": {
-        "title": "Iste'molchi",
-        "description": "Elektr energiyasi yakuniy iste'molchiga yoki tarmoqqa uzatiladi."
+        "title": "Iste'molçi",
+        "description": "Elektr energiyasi yakuniy iste'molçiga yoki tarmoqqa uzatiladi."
       },
-      "note": "Ishtirokchilarning huquqiy nomlari joriy tarjimalardagi shaklda saqlandi."
+      "note": "Iştirokçilarning huquqiy nomlari joriy tarjimalardagi şaklda saqlandi."
     },
     "project": {
       "eyebrow": "Joriy loyiha",
       "title": "Margunenkova kanalidagi Mikro GES-1",
-      "description": "Yashil Energiya Toshkent viloyati Oqqo'rg'on tumanidagi Margunenkova kanalida Mikro GES-1 loyihasini amalga oshirmoqda. Obyekt mahalliy suv resurslaridan samarali foydalanishga mo'ljallangan.",
-      "imageAlt": "Kichik gidroelektr stansiyasi va suv kanalining mavzuli tasviri",
-      "imageBadge": "Mikro GES bo'yicha umumiy mavzuli tasvir",
+      "description": "Yashil Energiya Toşkent viloyati Oqqörğon tumanidagi Margunenkova kanalida Mikro GES-1 loyihasini amalga oşirmoqda. Obyekt mahalliy suv resurslaridan samarali foydalanişga möljallangan.",
+      "imageAlt": "Kiçik gidroelektr stansiyasi va suv kanalining mavzuli tasviri",
+      "imageBadge": "Mikro GES böyiça umumiy mavzuli tasvir",
       "facts": {
         "capacity": {
-          "label": "O'rnatilgan quvvat",
+          "label": "Örnatilgan quvvat",
           "value": "270 kVt"
         },
         "location": {
-          "label": "Joylashuv",
-          "value": "Toshkent viloyati Oqqo'rg'on tumani"
+          "label": "Joylaşuv",
+          "value": "Toşkent viloyati Oqqörğon tumani"
         },
         "object": {
           "label": "Obyekt",
@@ -610,28 +610,28 @@
         }
       },
       "badges": {
-        "waterResource": "Suv resurslaridan foydalanish",
+        "waterResource": "Suv resurslaridan foydalaniş",
         "localGeneration": "Mahalliy generatsiya",
-        "renewable": "Qayta tiklanuvchi energetika"
+        "renewable": "Qayta tiklanuvçi energetika"
       }
     },
     "status": {
       "eyebrow": "Joriy holat",
       "title": "Mikro GES obyektlari ma'lumotlari",
-      "description": "Ushbu bo'lim mavjud manbadagi tuzilmali loyiha ma'lumotlaridan foydalanadi. Ma'lumotlar bo'lmasa, sahifa soxta statistikani ko'rsatmaydi.",
+      "description": "Uşbu bölim mavjud manbadagi tuzilmali loyiha ma'lumotlaridan foydalanadi. Ma'lumotlar bölmasa, sahifa soxta statistikani körsatmaydi.",
       "cardLabel": "Operatsion ma'lumotlar",
       "cardTitle": "Joriy manbadagi Mikro GES portfeli",
-      "capacityLabel": "Mavjud yozuvlar bo'yicha umumiy quvvat",
+      "capacityLabel": "Mavjud yozuvlar böyiça umumiy quvvat",
       "objectsLabel": "Ma'lumotlar manbasidagi obyektlar",
       "regionsLabel": "Ma'lumotlar manbasidagi hududlar",
       "mapTitle": "Mikro GES obyektlari geografiyasi",
       "emptyTitle": "Tuzilmali ma'lumotlar hali e'lon qilinmagan",
-      "emptyText": "Manbada tasdiqlangan Mikro GES obyektlari paydo bo'lganda, ushbu blok sahifa arxitekturasini o'zgartirmasdan xarita va ko'rsatkichlarni ko'rsata oladi."
+      "emptyText": "Manbada tasdiqlangan Mikro GES obyektlari paydo bölganda, uşbu blok sahifa arxitekturasini özgartirmasdan xarita va körsatkiçlarni körsata oladi."
     },
     "legal": {
       "eyebrow": "Normativ-huquqiy asos",
-      "title": "Mikro GES tarmog'ini rivojlantirish bo'yicha qaror",
-      "description": "O'zbekiston Respublikasi Prezidentining 2025-yil 28-martdagi PQ-129-sonli qarori mikro gidroelektr stansiyalari tarmog'ini rivojlantirish chora-tadbirlarini belgilaydi. Hujjat suv resurslaridan oqilona foydalanish hamda iqtisodiyot tarmoqlari va aholining elektr ta'minoti barqarorligini oshirishga qaratilgan.",
+      "title": "Mikro GES tarmoğini rivojlantiriş böyiça qaror",
+      "description": "Özbekiston Respublikasi Prezidentining 2025-yil 28-martdagi PQ-129-sonli qarori mikro gidroelektr stansiyalari tarmoğini rivojlantiriş çora-tadbirlarini belgilaydi. Hujjat suv resurslaridan oqilona foydalaniş hamda iqtisodiyot tarmoqlari va aholining elektr ta'minoti barqarorligini oşirişga qaratilgan.",
       "dateLabel": "Hujjat sanasi",
       "dateValue": "2025-yil 28-mart",
       "documentLabel": "Raqami",
@@ -640,155 +640,155 @@
     "cta": {
       "eyebrow": "Hamkorlik",
       "title": "Suv energetikasi salohiyatini rivojlantiramiz",
-      "text": "Yashil Energiya kichik gidroenergetika loyihalarini amalga oshiradi hamda davlat tashkilotlari, investorlar va texnik hamkorlar bilan ishlaydi.",
-      "button": "Bog'lanish"
+      "text": "Yashil Energiya kiçik gidroenergetika loyihalarini amalga oşiradi hamda davlat taşkilotlari, investorlar va texnik hamkorlar bilan işlaydi.",
+      "button": "Boğlaniş"
     },
     "mapLabel": "Quvvat",
     "mapLabelUnit": "kVt",
     "mapLabel1": "Status",
-    "planning": "Rejalashtirish"
+    "planning": "Rejalaştiriş"
   },
   "ChargingStationPage": {
-    "heroTitle": "Elektromobillarni quvvatlash stansiyalari",
+    "heroTitle": "Elektromobillarni quvvatlaş stansiyalari",
     "breadcrumbs": {
-      "label": "Yo'l xaritasi"
+      "label": "Yöl xaritasi"
     },
     "hero": {
-      "eyebrow": "Quvvatlash infratuzilmasi",
-      "title": "Elektromobillarni quvvatlash stansiyalari",
-      "subtitle": "O'zbekiston bo'ylab toza transport uchun ishonchli quvvatlash tarmog'ini rivojlantiramiz, shunda elektromobilga o'tish ishonchli bo'ladi.",
+      "eyebrow": "Quvvatlaş infratuzilmasi",
+      "title": "Elektromobillarni quvvatlaş stansiyalari",
+      "subtitle": "Özbekiston böylab toza transport uçun işonçli quvvatlaş tarmoğini rivojlantiramiz, şunda elektromobilga ötiş işonçli böladi.",
       "primaryCta": "Qanday quvvatlanadi",
-      "secondaryCta": "Tarmoqni ko'rish",
+      "secondaryCta": "Tarmoqni köriş",
       "imageAlt": "Yashil Energiya stansiyasida elektromobil quvvatlanmoqda",
-      "visualTitle": "Quvvatlash tarmog'i",
-      "visualText": "Elektr transport uchun toza energiya"
+      "visualTitle": "Quvvatlaş tarmoği",
+      "visualText": "Elektr transport uçun toza energiya"
     },
     "metrics": {
-      "label": "Quvvatlash tarmog'i ko'rsatkichlari",
+      "label": "Quvvatlaş tarmoği körsatkiçlari",
       "stations": {
-        "label": "Quvvatlash stansiyalari",
-        "description": "Yashil Energiya tarmog'idagi quvvatlash stansiyalari, joriy ma'lumotlar asosida."
+        "label": "Quvvatlaş stansiyalari",
+        "description": "Yashil Energiya tarmoğidagi quvvatlaş stansiyalari, joriy ma'lumotlar asosida."
       },
       "regions": {
         "label": "Qamrab olingan hududlar",
-        "description": "O'zbekistonning stansiyalarimiz allaqachon ishlab turgan hududlari.",
+        "description": "Özbekistonning stansiyalarimiz allaqaçon işlab turgan hududlari.",
         "fallbackValue": "3+"
       },
       "power": {
         "label": "Umumiy quvvat",
-        "description": "Quvvatlash tarmog'ining umumiy o'rnatilgan quvvati, kilovattda."
+        "description": "Quvvatlaş tarmoğining umumiy örnatilgan quvvati, kilovattda."
       },
       "launch": {
         "value": "2025",
-        "label": "Tarmoq ishga tushdi",
-        "description": "Yashil Energiya dastlabki quvvatlash stansiyalari ishga tushgan yil."
+        "label": "Tarmoq işga tuşdi",
+        "description": "Yashil Energiya dastlabki quvvatlaş stansiyalari işga tuşgan yil."
       }
     },
     "benefits": {
-      "eyebrow": "Nima uchun muhim",
-      "title": "O'zbekistonga quvvatlash tarmog'i nega kerak",
-      "description": "Elektr transport chiqindilarni kamaytiradi, xarajatlarni qisqartiradi va energetika tizimini barqaror hamda raqamli qiladi.",
+      "eyebrow": "Nima uçun muhim",
+      "title": "Özbekistonga quvvatlaş tarmoği nega kerak",
+      "description": "Elektr transport çiqindilarni kamaytiradi, xarajatlarni qisqartiradi va energetika tizimini barqaror hamda raqamli qiladi.",
       "environment": {
         "title": "Toza havo",
-        "description": "Elektromobillar chiqindi gaz chiqarmaydi, shaharlarda karbonat angidrid va boshqa ifloslantiruvchilarni kamaytiradi."
+        "description": "Elektromobillar çiqindi gaz çiqarmaydi, şaharlarda karbonat angidrid va boşqa ifloslantiruvçilarni kamaytiradi."
       },
       "energy": {
-        "title": "Energiyadan oqilona foydalanish",
-        "description": "Elektromobillar chetdan keltiriladigan yoqilg'iga bog'liqlikni kamaytiradi va mamlakat energiya balansini diversifikatsiya qiladi."
+        "title": "Energiyadan oqilona foydalaniş",
+        "description": "Elektromobillar çetdan keltiriladigan yoqilğiga boğliqlikni kamaytiradi va mamlakat energiya balansini diversifikatsiya qiladi."
       },
       "cost": {
-        "title": "Yo'l xarajatlari kamayadi",
-        "description": "Elektromobilni quvvatlash yoqilg'i quyishdan arzonroq, bu haydovchilar va biznes uchun transport xarajatlarini kamaytiradi."
+        "title": "Yöl xarajatlari kamayadi",
+        "description": "Elektromobilni quvvatlaş yoqilği quyişdan arzonroq, bu haydovçilar va biznes uçun transport xarajatlarini kamaytiradi."
       },
       "supply": {
         "title": "Barqaror energiya ta'minoti",
-        "description": "Stansiyalar qayta tiklanuvchi generatsiya bilan ishlashga mo'ljallangan va barqaror, ekologik toza ta'minotni qo'llab-quvvatlaydi."
+        "description": "Stansiyalar qayta tiklanuvçi generatsiya bilan işlaşga möljallangan va barqaror, ekologik toza ta'minotni qöllab-quvvatlaydi."
       },
       "growth": {
         "title": "Yangi iqtisodiy imkoniyatlar",
-        "description": "Quvvatlash tarmog'ining rivojlanishi yangi ish o'rinlari yaratadi va xususiy investorlar hamda xizmatlar uchun imkoniyatlar ochadi."
+        "description": "Quvvatlaş tarmoğining rivojlanişi yangi iş örinlari yaratadi va xususiy investorlar hamda xizmatlar uçun imkoniyatlar oçadi."
       },
       "digital": {
         "title": "Raqamli va qulay",
-        "description": "Stansiyalarni toping, seanslarni boshlang va quvvatlashni mobil ilovada kuzating, balansni to'ldirish va QR orqali to'lov bilan."
+        "description": "Stansiyalarni toping, seanslarni boşlang va quvvatlaşni mobil ilovada kuzating, balansni töldiriş va QR orqali tölov bilan."
       }
     },
     "network": {
       "eyebrow": "Bizning stansiyalar",
-      "title": "Quvvatlash tarmog'i",
-      "description": "Yashil Energiya stansiyalari qayerda ishlayotganini va ularning umumiy quvvati qanchaligini ko'ring.",
-      "summaryLabel": "Tarmoq sharhi",
-      "summaryTitle": "O'zbekiston hududlaridagi quvvatlash stansiyalari",
+      "title": "Quvvatlaş tarmoği",
+      "description": "Yashil Energiya stansiyalari qayerda işlayotganini va ularning umumiy quvvati qançaligini köring.",
+      "summaryLabel": "Tarmoq şarhi",
+      "summaryTitle": "Özbekiston hududlaridagi quvvatlaş stansiyalari",
       "capacityLabel": "Umumiy quvvat",
-      "stationsLabel": "Quvvatlash stansiyalari",
+      "stationsLabel": "Quvvatlaş stansiyalari",
       "regionsLabel": "Qamrab olingan hududlar",
       "statusLabel": "Holati",
       "mapTitle": "Stansiyalar xaritasi",
       "emptyTitle": "Tarmoq xaritasi tez orada",
-      "emptyText": "Stansiyalar bo'yicha ma'lumotlar tayyorlanmoqda. Shu vaqtda jamoamiz sizga eng yaqin quvvatlash nuqtasini topishda yordam beradi."
+      "emptyText": "Stansiyalar böyiça ma'lumotlar tayyorlanmoqda. Şu vaqtda jamoamiz sizga eng yaqin quvvatlaş nuqtasini topişda yordam beradi."
     },
     "chargingTypes": {
-      "eyebrow": "Quvvatlash turlari",
-      "title": "AC va DC quvvatlash — farqi nimada",
-      "description": "Turli konnektorlar va quvvat darajalari turli sayohatlarga mos keladi, tungi to'ldirishdan yo'ldagi tez quvvatlashgacha.",
+      "eyebrow": "Quvvatlaş turlari",
+      "title": "AC va DC quvvatlaş — farqi nimada",
+      "description": "Turli konnektorlar va quvvat darajalari turli sayohatlarga mos keladi, tungi töldirişdan yöldagi tez quvvatlaşgaça.",
       "powerLabel": "Quvvat",
-      "timeLabel": "Taxminiy quvvatlash vaqti",
+      "timeLabel": "Taxminiy quvvatlaş vaqti",
       "connectorLabel": "Konnektorlar",
-      "bestForLabel": "Nima uchun mos",
+      "bestForLabel": "Nima uçun mos",
       "ac": {
-        "name": "AC — standart quvvatlash",
+        "name": "AC — standart quvvatlaş",
         "badge": "Sekin / tunda",
-        "power": "22 kVt gacha",
+        "power": "22 kVt gaça",
         "time": "4–8 soat",
         "connector": "Type 2, GB/T AC",
-        "bestFor": "Uy, ofis va uzoq muddatli to'xtash"
+        "bestFor": "Uy, ofis va uzoq muddatli töxtaş"
       },
       "dc": {
-        "name": "DC — tez quvvatlash",
-        "badge": "Tez / yo'lda",
+        "name": "DC — tez quvvatlaş",
+        "badge": "Tez / yölda",
         "power": "60–120 kVt va yuqori",
         "time": "20–60 daqiqa",
         "connector": "GB/T DC, CCS2",
-        "bestFor": "Avtomagistrallar, hablar va tez to'ldirish"
+        "bestFor": "Avtomagistrallar, hablar va tez töldiriş"
       },
-      "note": "Konnektor standartlari va quvvat ko'rsatkichlari O'zbekiston bozori uchun taxminiy bo'lib, har bir stansiya bo'yicha aniqlanadi."
+      "note": "Konnektor standartlari va quvvat körsatkiçlari Özbekiston bozori uçun taxminiy bölib, har bir stansiya böyiça aniqlanadi."
     },
     "offer": {
-      "eyebrow": "Xizmat shartlari",
-      "title": "Quvvatlashdan oldin shartlar bilan tanishing",
-      "description": "Quvvatlash tariflari va xizmat shartlari ommaviy ofertada bayon etilgan. Iltimos, stansiyalardan foydalanishdan oldin u bilan tanishing.",
+      "eyebrow": "Xizmat şartlari",
+      "title": "Quvvatlaşdan oldin şartlar bilan tanişing",
+      "description": "Quvvatlaş tariflari va xizmat şartlari ommaviy ofertada bayon etilgan. Iltimos, stansiyalardan foydalanişdan oldin u bilan tanişing.",
       "button": "Ommaviy oferta",
-      "note": "Tarif bo'yicha savolingiz bormi? Qo'llab-quvvatlash xizmati doim aloqada."
+      "note": "Tarif böyiça savolingiz bormi? Qöllab-quvvatlaş xizmati doim aloqada."
     },
     "cta": {
       "eyebrow": "Hamkorlik",
-      "title": "Hududingizda quvvatlash stansiyasini joylashtirmoqchimisiz?",
-      "text": "Stansiya joylashtiring yoki O'zbekistonning o'sib borayotgan quvvatlash tarmog'iga hamkor bo'ling. Ob'ektingiz uchun variantlarni muhokama qilamiz.",
-      "button": "Biz bilan bog'lanish",
-      "phoneLabel": "Qo'ng'iroq qilish"
+      "title": "Hududingizda quvvatlaş stansiyasini joylaştirmoqçimisiz?",
+      "text": "Stansiya joylaştiring yoki Özbekistonning ösib borayotgan quvvatlaş tarmoğiga hamkor böling. Ob'ektingiz uçun variantlarni muhokama qilamiz.",
+      "button": "Biz bilan boğlaniş",
+      "phoneLabel": "Qönğiroq qiliş"
     },
     "mapLabel": "Quvvat",
     "mapLabelUnit": "kVt",
     "mapLabel1": "Status",
-    "running": "Ishlamoqda",
-    "construction": "Qurilish",
-    "commissioning": "Ishga tushirish",
+    "running": "Işlamoqda",
+    "construction": "Quriliş",
+    "commissioning": "Işga tuşiriş",
     "seoSections": [
       {
         "id": "price",
-        "title": "Quvvatlash qancha turadi",
+        "title": "Quvvatlaş qança turadi",
         "body": [
           {
             "type": "p",
-            "text": "Siz avtomobilingiz olgan elektr energiyasi uchun to'laysiz: yakuniy summa quvvatlangan kilovatt-soatlar miqdoriga va stansiya tarifiga bog'liq. Quvvatlash tugaganidan keyin avtoturargoh uchun haq ham olinadi — batafsil «Ko'p beriladigan savollar» bo'limida."
+            "text": "Siz avtomobilingiz olgan elektr energiyasi uçun tölaysiz: yakuniy summa quvvatlangan kilovatt-soatlar miqdoriga va stansiya tarifiga boğliq. Quvvatlaş tugaganidan keyin avtoturargoh uçun haq ham olinadi — batafsil «Köp beriladigan savollar» bölimida."
           },
           {
             "type": "p",
-            "text": "Amaldagi tariflar quvvatlashni boshlashdan oldin Yashil Energiya ilovasida ko'rsatiladi. Sessiyaning yakuniy summasi quvvatlash tugashi bilan ilovada ko'rinadi; agar avtoturargoh uchun haq hisoblangan bo'lsa, u shu summaga kiradi."
+            "text": "Amaldagi tariflar quvvatlaşni boşlaşdan oldin Yashil Energiya ilovasida körsatiladi. Sessiyaning yakuniy summasi quvvatlaş tugaşi bilan ilovada körinadi; agar avtoturargoh uçun haq hisoblangan bölsa, u şu summaga kiradi."
           },
           {
             "type": "p",
-            "text": "Maydoncha egalari uchun: agar o'z hududingizda quvvatlash stansiyasini joylashtirmoqchi bo'lsangiz, stansiyani o'rnatish va unga xizmat ko'rsatishni kompaniya o'z zimmasiga oladi. Sizdan — joy, sizga — mijozlar oqimi va daromad. Shartlar alohida kelishiladi."
+            "text": "Maydonça egalari uçun: agar öz hududingizda quvvatlaş stansiyasini joylaştirmoqçi bölsangiz, stansiyani örnatiş va unga xizmat körsatişni kompaniya öz zimmasiga oladi. Sizdan — joy, sizga — mijozlar oqimi va daromad. Şartlar alohida kelişiladi."
           }
         ]
       },
@@ -799,196 +799,196 @@
           {
             "type": "list",
             "items": [
-              "Asosiy yo'nalishlardagi tarmoq. Stansiyalar odamlar boradigan joylarda: tog'da, M39 trassasida, viloyatlarda.",
-              "Tezkor quvvatlash. 60 kVt dan yuqori stansiyalarda — 20 daqiqadan 60 daqiqagacha.",
+              "Asosiy yönalişlardagi tarmoq. Stansiyalar odamlar boradigan joylarda: toğda, M39 trassasida, viloyatlarda.",
+              "Tezkor quvvatlaş. 60 kVt dan yuqori stansiyalarda — 20 daqiqadan 60 daqiqagaça.",
               "Keng tarqalgan konnektorlar. GB/T va CCS2.",
-              "Oson to'lov. Hammasi ilova orqali: balans, QR-kod, sessiya, yakuniy summa.",
-              "Shaffof tariflar. Ommaviy ofertada e'lon qilingan va quvvatlashdan oldin ilovada ko'rinadi.",
-              "Qo'llab-quvvatlash. EQS texnik qo'llab-quvvatlash xizmati: +998 90 830 10 00, har kuni 9:00 dan 18:00 gacha. Ofis qabulxonasi: +998 55 511 88 44.",
-              "Biznes uchun. O'z maydonchangizda stansiya joylashtiring: o'rnatish va xizmat ko'rsatish — kompaniya hisobidan."
+              "Oson tölov. Hammasi ilova orqali: balans, QR-kod, sessiya, yakuniy summa.",
+              "Şaffof tariflar. Ommaviy ofertada e'lon qilingan va quvvatlaşdan oldin ilovada körinadi.",
+              "Qöllab-quvvatlaş. EQS texnik qöllab-quvvatlaş xizmati: +998 90 830 10 00, har kuni 9:00 dan 18:00 gaça. Ofis qabulxonasi: +998 55 511 88 44.",
+              "Biznes uçun. Öz maydonçangizda stansiya joylaştiring: örnatiş va xizmat körsatiş — kompaniya hisobidan."
             ]
           }
         ]
       },
       {
         "id": "cases",
-        "title": "Yashil Energiya quvvatlash tarmog'i",
+        "title": "Yashil Energiya quvvatlaş tarmoği",
         "body": [
           {
             "type": "p",
-            "text": "Bugun Yashil Energiya tarmog'ida 14 ta stansiya ishlab turibdi — yetti hududda umumiy quvvati 2 440 kVt bo'lgan 26 ta quvvatlash ustuni: Toshkent shahri, Toshkent, Jizzax, Qashqadaryo, Buxoro, Andijon va Navoiy viloyatlari."
+            "text": "Bugun Yashil Energiya tarmoğida 14 ta stansiya işlab turibdi — yetti hududda umumiy quvvati 2 440 kVt bölgan 26 ta quvvatlaş ustuni: Toşkent şahri, Toşkent, Jizzax, Qaşqadaryo, Buxoro, Andijon va Navoiy viloyatlari."
           },
           {
             "type": "list",
             "items": [
-              "Bir nechta misol:",
-              "Chimyon (Bo'stonliq tumani) — 8 ta quvvatlash ustuni, 600 kVt. Tarmoqdagi eng yirik nuqta: endi elektromobilda toqqa bemalol chiqib, qaytib kelsa bo'ladi.",
-              "M39 trassasi, G'azli (Romitan tumani) — yonma-yon ikkita stansiya, 240 kVt. Toshkent — Buxoro yo'lini endi elektromobilda bosib o'tish mumkin.",
-              "Yangi Toshkent (Energetiklar ko'chasi) — 6 ta quvvatlash ustuni, 480 kVt. Poytaxtdagi eng quvvatli nuqta.",
-              "Jizzax viloyati — uchta nuqta: ikkitasi M39 va A-376 trassalarida, haydovchilar baribir to'xtaydigan joylarda, shuning uchun tushlik paytida quvvatlab olsa bo'ladi; uchinchisi — Zomin tumanidagi mehmonxona yonida.",
-              "Qarshi — 160 kVt dan ikkita tezkor stansiya."
+              "Bir neçta misol:",
+              "Çimyon (Böstonliq tumani) — 8 ta quvvatlaş ustuni, 600 kVt. Tarmoqdagi eng yirik nuqta: endi elektromobilda toqqa bemalol çiqib, qaytib kelsa böladi.",
+              "M39 trassasi, Ğazli (Romitan tumani) — yonma-yon ikkita stansiya, 240 kVt. Toşkent — Buxoro yölini endi elektromobilda bosib ötiş mumkin.",
+              "Yangi Toşkent (Energetiklar köçasi) — 6 ta quvvatlaş ustuni, 480 kVt. Poytaxtdagi eng quvvatli nuqta.",
+              "Jizzax viloyati — uçta nuqta: ikkitasi M39 va A-376 trassalarida, haydovçilar baribir töxtaydigan joylarda, şuning uçun tuşlik paytida quvvatlab olsa böladi; uçinçisi — Zomin tumanidagi mehmonxona yonida.",
+              "Qarşi — 160 kVt dan ikkita tezkor stansiya."
             ]
           },
           {
             "type": "p",
-            "text": "Manzillari bilan to'liq ro'yxat — shu sahifadagi xaritada."
+            "text": "Manzillari bilan töliq röyxat — şu sahifadagi xaritada."
           }
         ]
       },
       {
         "id": "faq",
-        "title": "Ko'p beriladigan savollar",
+        "title": "Köp beriladigan savollar",
         "body": [
           {
             "type": "qa",
-            "q": "Quvvatlash qancha vaqt oladi?",
-            "a": "Quvvati 60 kVt dan yuqori tezkor stansiyalarda — 20 daqiqadan 60 daqiqagacha. Quvvati 22 kVt gacha bo'lgan sekin stansiyalarda — 4–8 soat, bu tunda quvvatlash uchun qulay variant."
+            "q": "Quvvatlaş qança vaqt oladi?",
+            "a": "Quvvati 60 kVt dan yuqori tezkor stansiyalarda — 20 daqiqadan 60 daqiqagaça. Quvvati 22 kVt gaça bölgan sekin stansiyalarda — 4–8 soat, bu tunda quvvatlaş uçun qulay variant."
           },
           {
             "type": "qa",
             "q": "Stansiyalarda qanday konnektorlar bor?",
-            "a": "GB/T — o'zgaruvchan (AC) va o'zgarmas (DC) tok bilan quvvatlash uchun, CCS2 — tezkor DC-quvvatlash uchun."
+            "a": "GB/T — özgaruvçan (AC) va özgarmas (DC) tok bilan quvvatlaş uçun, CCS2 — tezkor DC-quvvatlaş uçun."
           },
           {
             "type": "qa",
             "q": "Stansiya mening avtomobilimga mos keladimi?",
-            "a": "Agar avtomobilingiz GB/T yoki CCS2 konnektorini qo'llab-quvvatlasa, Yashil Energiya stansiyalarida quvvatlashingiz mumkin."
+            "a": "Agar avtomobilingiz GB/T yoki CCS2 konnektorini qöllab-quvvatlasa, Yashil Energiya stansiyalarida quvvatlaşingiz mumkin."
           },
           {
             "type": "qa",
-            "q": "Quvvatlash uchun qanday to'layman?",
-            "a": "Yashil Energiya ilovasi orqali: balansni to'ldiring, stansiyaning QR-kodini skanerlang va sessiyani boshlang."
+            "q": "Quvvatlaş uçun qanday tölayman?",
+            "a": "Yashil Energiya ilovasi orqali: balansni töldiring, stansiyaning QR-kodini skanerlang va sessiyani boşlang."
           },
           {
             "type": "qa",
-            "q": "Tariflarni qayerdan ko'rsam bo'ladi?",
-            "a": "Saytdagi ommaviy ofertada va quvvatlashni boshlashdan oldin ilovada."
+            "q": "Tariflarni qayerdan körsam böladi?",
+            "a": "Saytdagi ommaviy ofertada va quvvatlaşni boşlaşdan oldin ilovada."
           },
           {
             "type": "qa",
-            "q": "Quvvatlashdan keyin avtoturargoh uchun haq olinadimi?",
-            "a": "Ha, barcha stansiyalarda. Quvvatlash sessiyasi tugaganidan so'ng joyni bepul bo'shatish uchun sizda 20 daqiqa bor. Shundan keyin turib qolgan har bir daqiqa uchun 500 so'm hisoblanadi (ommaviy ofertaning 3.4-bandi). 20 daqiqa quvvatlash sessiyasi tugagan paytdan boshlab hisoblanadi — sessiya holatini ilovada kuzatib boring."
+            "q": "Quvvatlaşdan keyin avtoturargoh uçun haq olinadimi?",
+            "a": "Ha, barça stansiyalarda. Quvvatlaş sessiyasi tugaganidan söng joyni bepul böşatiş uçun sizda 20 daqiqa bor. Şundan keyin turib qolgan har bir daqiqa uçun 500 söm hisoblanadi (ommaviy ofertaning 3.4-bandi). 20 daqiqa quvvatlaş sessiyasi tugagan paytdan boşlab hisoblanadi — sessiya holatini ilovada kuzatib boring."
           },
           {
             "type": "qa",
-            "q": "Avtomobil hali quvvatlanayotgan bo'lsa-da, avtoturargoh uchun haq yechilgan bo'lsa nima qilaman?",
-            "a": "EQS texnik qo'llab-quvvatlash xizmatiga qo'ng'iroq qiling: +998 90 830 10 00, har kuni 9:00 dan 18:00 gacha. Sessiyani stansiya ma'lumotlari bo'yicha tekshiramiz. Texnik nosozlik tasdiqlansa, siz bilan kelishgan holda kompensatsiya beriladi — promokod, chegirma yoki balansga bonus ko'rinishida (ommaviy ofertaning 4.9-bandi)."
+            "q": "Avtomobil hali quvvatlanayotgan bölsa-da, avtoturargoh uçun haq yeçilgan bölsa nima qilaman?",
+            "a": "EQS texnik qöllab-quvvatlaş xizmatiga qönğiroq qiling: +998 90 830 10 00, har kuni 9:00 dan 18:00 gaça. Sessiyani stansiya ma'lumotlari böyiça tekşiramiz. Texnik nosozlik tasdiqlansa, siz bilan kelişgan holda kompensatsiya beriladi — promokod, çegirma yoki balansga bonus körinişida (ommaviy ofertaning 4.9-bandi)."
           },
           {
             "type": "qa",
             "q": "Eng yaqin stansiyani qanday topaman?",
-            "a": "Shu sahifadagi xaritada — unda ishlab turgan barcha stansiyalarning manzil va koordinatalari ko'rsatilgan. Ro'yxat yangi nuqtalar ochilishi bilan yangilanib boradi."
+            "a": "Şu sahifadagi xaritada — unda işlab turgan barça stansiyalarning manzil va koordinatalari körsatilgan. Röyxat yangi nuqtalar oçilişi bilan yangilanib boradi."
           },
           {
             "type": "qa",
-            "q": "Stansiyada muammo chiqsa nima qilaman?",
-            "a": "EQS texnik qo'llab-quvvatlash xizmatiga qo'ng'iroq qiling: +998 90 830 10 00, har kuni 9:00 dan 18:00 gacha. Ofis qabulxonasi: +998 55 511 88 44."
+            "q": "Stansiyada muammo çiqsa nima qilaman?",
+            "a": "EQS texnik qöllab-quvvatlaş xizmatiga qönğiroq qiling: +998 90 830 10 00, har kuni 9:00 dan 18:00 gaça. Ofis qabulxonasi: +998 55 511 88 44."
           },
           {
             "type": "qa",
-            "q": "O'z hududimda quvvatlash stansiyasini o'rnatish mumkinmi?",
-            "a": "Ha. Ariza qoldiring — mutaxassislar maydonchani baholab, shartlarni taklif qiladi."
+            "q": "Öz hududimda quvvatlaş stansiyasini örnatiş mumkinmi?",
+            "a": "Ha. Ariza qoldiring — mutaxassislar maydonçani baholab, şartlarni taklif qiladi."
           }
         ]
       }
     ]
   },
   "ChargingGuide": {
-    "eyebrow": "Elektromobilni quvvatlash yo'riqnomasi",
-    "title": "Elektromobilni qanday quvvatlash kerak",
-    "subtitle": "Yashil Energiya ilovasi orqali stansiyani topishdan tortib quvvatlashni xavfsiz yakunlashgacha bo'lgan oddiy bosqichlar.",
-    "stepLabel": "{number}-bosqich",
+    "eyebrow": "Elektromobilni quvvatlaş yöriqnomasi",
+    "title": "Elektromobilni qanday quvvatlaş kerak",
+    "subtitle": "Yashil Energiya ilovasi orqali stansiyani topişdan tortib quvvatlaşni xavfsiz yakunlaşgaça bölgan oddiy bosqiçlar.",
+    "stepLabel": "{number}-bosqiç",
     "step1": {
       "title": "Ilovani yuklab oling",
-      "description": "Quvvatlash seanslarini boshqarish uchun Yashil Energiya mobil ilovasini o'rnating va tizimga kiring."
+      "description": "Quvvatlaş seanslarini boşqariş uçun Yashil Energiya mobil ilovasini örnating va tizimga kiring."
     },
     "step2": {
-      "title": "Balansni to'ldiring",
-      "description": "Quvvatlashni kechiktirmasdan boshlash uchun hisobingizga oldindan mablag' kiriting."
+      "title": "Balansni töldiring",
+      "description": "Quvvatlaşni keçiktirmasdan boşlaş uçun hisobingizga oldindan mablağ kiriting."
     },
     "step3": {
       "title": "Stansiyani toping",
-      "description": "Xaritadan yaqin atrofdagi bo'sh quvvatlash stansiyasini tanlang va yo'nalishni belgilang."
+      "description": "Xaritadan yaqin atrofdagi böş quvvatlaş stansiyasini tanlang va yönalişni belgilang."
     },
     "step4": {
       "title": "Kabelni ulang",
-      "description": "Avtomobilni qurilma yoniga qo'ying, quvvatlash portini oching va kabelni mahkam ulang."
+      "description": "Avtomobilni qurilma yoniga qöying, quvvatlaş portini oçing va kabelni mahkam ulang."
     },
     "step5": {
-      "title": "Quvvatlashni boshlang",
-      "description": "Ilovada kerakli konnektorni tanlang va avtomobil tayyor bo'lganda seansni ishga tushiring."
+      "title": "Quvvatlaşni boşlang",
+      "description": "Ilovada kerakli konnektorni tanlang va avtomobil tayyor bölganda seansni işga tuşiring."
     },
     "step6": {
       "title": "Avtomobil quvvatlanmoqda",
       "description": "Batareya foizi, quvvat va seans holatini real vaqt rejimida kuzatib boring."
     },
     "step7": {
-      "title": "Quvvatlashni yakunlang",
-      "description": "Ilovada seansni to'xtating, kabelni ajrating va yakuniy to'lov ma'lumotlarini tekshiring. Joyni 20 daqiqa ichida bo'shating — keyin avtoturargoh uchun haq hisoblanadi."
+      "title": "Quvvatlaşni yakunlang",
+      "description": "Ilovada seansni töxtating, kabelni ajrating va yakuniy tölov ma'lumotlarini tekşiring. Joyni 20 daqiqa içida böşating — keyin avtoturargoh uçun haq hisoblanadi."
     }
   },
   "LinksPage": {
     "title": "Foydali havolalar",
-    "legalDatabase": "O'zbekiston Respublikasi qonunchilik ma'lumotlari milliy bazasi",
-    "energyMinistry": "O'zbekiston Respublikasi Energetika vazirligi",
-    "investmentMinistry": "O'zbekiston Respublikasi Investitsiyalar, sanoat va savdo vazirligi"
+    "legalDatabase": "Özbekiston Respublikasi qonunçilik ma'lumotlari milliy bazasi",
+    "energyMinistry": "Özbekiston Respublikasi Energetika vazirligi",
+    "investmentMinistry": "Özbekiston Respublikasi Investitsiyalar, sanoat va savdo vazirligi"
   },
   "FeedbackPage": {
     "title": "FIKR-MULOHAZA",
-    "name": "F.I.SH",
+    "name": "F.I.Ş",
     "phone": "Telefon raqami",
     "comment": "Izoh",
-    "send": "Jo'natish",
-    "verificationRequired": "Iltimos, tekshiruvdan o'ting.",
-    "verificationUnavailable": "Tekshiruv hozircha sozlanmagan.",
-    "submitSuccess": "{name}, murojaatingiz uchun rahmat! Tez orada siz bilan bog'lanamiz.",
-    "submitError": "Xabarni yuborishda xatolik yuz berdi.",
-    "subtitle": "Ariza qoldiring — jamoamiz loyihangizni muhokama qilish va savollaringizga javob berish uchun siz bilan bog'lanadi.",
+    "send": "Jönatiş",
+    "verificationRequired": "Iltimos, tekşiruvdan öting.",
+    "verificationUnavailable": "Tekşiruv hozirça sozlanmagan.",
+    "submitSuccess": "{name}, murojaatingiz uçun rahmat! Tez orada siz bilan boğlanamiz.",
+    "submitError": "Xabarni yuborişda xatolik yuz berdi.",
+    "subtitle": "Ariza qoldiring — jamoamiz loyihangizni muhokama qiliş va savollaringizga javob beriş uçun siz bilan boğlanadi.",
     "email": "Email",
     "sending": "Yuborilmoqda…",
-    "fieldRequired": "Bu maydonni to'ldirish shart.",
-    "emailInvalid": "Yaroqli elektron pochta manzilini kiriting.",
+    "fieldRequired": "Bu maydonni töldiriş şart.",
+    "emailInvalid": "Yaroqli elektron poçta manzilini kiriting.",
     "successTitle": "Ariza yuborildi",
-    "sendAnother": "Yana ariza yuborish"
+    "sendAnother": "Yana ariza yuboriş"
   },
   "ContactsPage": {
     "title": "Kontaktlar",
     "phone": "Telefon raqami",
     "address": "Manzil",
-    "address1": "Toshkent shahri, Yunusobod tumani, Bodomzor ko'chasi, 2B-uy",
-    "landmark": "Mo'ljal",
+    "address1": "Toşkent şahri, Yunusobod tumani, Bodomzor köçasi, 2B-uy",
+    "landmark": "Möljal",
     "landmark1": "UZGIDROMET",
-    "email": "Elektron pochta",
+    "email": "Elektron poçta",
     "title1": "Bizning manzil",
-    "legalName": "To'liq nomi",
+    "legalName": "Töliq nomi",
     "taxId": "STIR",
-    "callCenter": "Mijozlar uchun call-markaz",
+    "callCenter": "Mijozlar uçun call-markaz",
     "office": "Ofis qabulxonasi",
-    "chargingSupport": "EQS texnik qo'llab-quvvatlash xizmati",
-    "phoneHint": "Savol va murojaatlar bo'yicha call-markazga qo'ng'iroq qiling. Ofis qabulxonasi sizni kerakli xodim bilan bog'laydi.",
-    "legalNameValue": "\"YASHIL ENERGIYA\" mas'uliyati cheklangan jamiyat qo'shma korxona",
-    "mapFrameTitle": "Yashil Energiya ofisining Toshkentdagi joylashuvi",
-    "department1": "Moliyaviy rivojlanish bo'limi",
-    "department2": "Xaridlar bo'limi",
-    "department3": "Mijozlar bo'limi"
+    "chargingSupport": "EQS texnik qöllab-quvvatlaş xizmati",
+    "phoneHint": "Savol va murojaatlar böyiça call-markazga qönğiroq qiling. Ofis qabulxonasi sizni kerakli xodim bilan boğlaydi.",
+    "legalNameValue": "\"YASHIL ENERGIYA\" mas'uliyati çeklangan jamiyat qöşma korxona",
+    "mapFrameTitle": "Yashil Energiya ofisining Toşkentdagi joylaşuvi",
+    "department1": "Moliyaviy rivojlaniş bölimi",
+    "department2": "Xaridlar bölimi",
+    "department3": "Mijozlar bölimi"
   },
   "InstallationPage": {
-    "title": "Qanday qilib mijozimiz bo'lish mumkin",
-    "intro": "Yashil Energiya ijtimoiy soha obyektlari, davlat organlari va tashkilotlarga binoda quyosh fotoelektr stansiyasini o'rnatish imkoniyatini baholash va tasdiqlangan tartibda toza elektr energiyasini olishda yordam beradi.",
-    "stepsTitle": "Ariza yuborish tartibi",
-    "step1": "Tashkilot blankasida rasmiy murojaat tayyorlang.",
-    "step2": "Obyekt bo'yicha asosiy ma'lumotlarni ilova qiling: manzil, balans saqlovchi, tom maydoni, joriy elektr iste'moli va mas'ul shaxs kontakti.",
-    "step3": "Ariza va ilovalarni dastlabki texnik ko'rib chiqish uchun Yashil Energiya'ga yuboring.",
-    "step4": "Ko'rib chiqilgandan so'ng siz bilan bog'laniladi va obyektni ko'zdan kechirish sanasi kelishib olinadi.",
+    "title": "Qanday qilib mijozimiz böliş mumkin",
+    "intro": "Yashil Energiya ijtimoiy soha obyektlari, davlat organlari va taşkilotlarga binoda quyoş fotoelektr stansiyasini örnatiş imkoniyatini baholaş va tasdiqlangan tartibda toza elektr energiyasini olişda yordam beradi.",
+    "stepsTitle": "Ariza yuboriş tartibi",
+    "step1": "Taşkilot blankasida rasmiy murojaat tayyorlang.",
+    "step2": "Obyekt böyiça asosiy ma'lumotlarni ilova qiling: manzil, balans saqlovçi, tom maydoni, joriy elektr iste'moli va mas'ul şaxs kontakti.",
+    "step3": "Ariza va ilovalarni dastlabki texnik körib çiqiş uçun Yashil Energiya'ga yuboring.",
+    "step4": "Körib çiqilgandan söng siz bilan boğlaniladi va obyektni közdan keçiriş sanasi kelişib olinadi.",
     "docsTitle": "Tavsiya etiladigan ilovalar",
-    "doc1": "Tashkilotning ro'yxatdan o'tganlik ma'lumotlari yoki rasmiy rekvizitlari nusxasi.",
-    "doc2": "Tom, fasad, elektr xonasi va hisoblagich shkafi fotosuratlari.",
-    "doc3": "Mavjud bo'lsa, oxirgi 12 oy uchun elektr iste'moli ma'lumotlari.",
+    "doc1": "Taşkilotning röyxatdan ötganlik ma'lumotlari yoki rasmiy rekvizitlari nusxasi.",
+    "doc2": "Tom, fasad, elektr xonasi va hisoblagiç şkafi fotosuratlari.",
+    "doc3": "Mavjud bölsa, oxirgi 12 oy uçun elektr iste'moli ma'lumotlari.",
     "doc4": "Mas'ul texnik vakilning aloqa ma'lumotlari.",
     "templateTitle": "Ariza namunasi",
-    "templateText": "Obyektimizda quyosh fotoelektr stansiyasini o'rnatish imkoniyatini ko'rib chiqishingizni so'raymiz. Texnik tekshiruv uchun kirishni ta'minlashga va so'rov bo'yicha qo'shimcha ma'lumot berishga tayyormiz.",
+    "templateText": "Obyektimizda quyoş fotoelektr stansiyasini örnatiş imkoniyatini körib çiqişingizni söraymiz. Texnik tekşiruv uçun kirişni ta'minlaşga va sörov böyiça qöşimça ma'lumot berişga tayyormiz.",
     "contactTitle": "Mas'ul kontakt",
-    "contactText": "Ariza va savollarni info@yashil-energiya.uz manziliga yoki tijorat bo'limiga yuborishingiz mumkin.",
+    "contactText": "Ariza va savollarni info@yashil-energiya.uz manziliga yoki tijorat bölimiga yuborişingiz mumkin.",
     "seoSections": [
       {
         "id": "price",
@@ -996,127 +996,127 @@
         "body": [
           {
             "type": "p",
-            "text": "Ariza qoldirish va obyektingiz bo'yicha hisob-kitob olish bepul. Ariza sizga hech qanday majburiyat yuklamaydi: avval raqamlarni ko'rasiz, keyin qaror qabul qilasiz."
+            "text": "Ariza qoldiriş va obyektingiz böyiça hisob-kitob oliş bepul. Ariza sizga heç qanday majburiyat yuklamaydi: avval raqamlarni körasiz, keyin qaror qabul qilasiz."
           },
           {
             "type": "p",
-            "text": "Ish modelining o'zi ham xarajat talab qilmaydi. Yashil Energiya quyosh fotoelektr stansiyasini o'z hisobidan quradi, siz esa faqat haqiqatda foydalangan elektr energiyangiz uchun — tarmoq tarifidan arzonroq narxda to'laysiz. Shartnomadagi narx tarifga bog'langan va tarif o'zgarsa, avtomatik qayta hisoblanadi."
+            "text": "Iş modelining özi ham xarajat talab qilmaydi. Yashil Energiya quyoş fotoelektr stansiyasini öz hisobidan quradi, siz esa faqat haqiqatda foydalangan elektr energiyangiz uçun — tarmoq tarifidan arzonroq narxda tölaysiz. Şartnomadagi narx tarifga boğlangan va tarif özgarsa, avtomatik qayta hisoblanadi."
           },
           {
             "type": "list",
             "items": [
               "Hisob-kitob natijasiga nimalar ta'sir qiladi:",
-              "stansiya joylashadigan tom yoki maydonning hajmi;",
+              "stansiya joylaşadigan tom yoki maydonning hajmi;",
               "obyektning kunduzgi elektr iste'moli;",
-              "obyektning joylashuvi, tomning qiyaligi va soya tushishi."
+              "obyektning joylaşuvi, tomning qiyaligi va soya tuşişi."
             ]
           },
           {
             "type": "p",
-            "text": "Arizadagi ma'lumotlar qanchalik aniq bo'lsa, dastlabki hisob-kitob ham shunchalik aniq chiqadi."
+            "text": "Arizadagi ma'lumotlar qançalik aniq bölsa, dastlabki hisob-kitob ham şunçalik aniq çiqadi."
           }
         ]
       },
       {
         "id": "process",
-        "title": "Arizadan keyin nima bo'ladi",
+        "title": "Arizadan keyin nima böladi",
         "body": [
           {
             "type": "steps",
             "items": [
-              "Ariza qoldirasiz. Shu sahifadagi forma orqali yoki telefon qilib. Arizalar ish vaqtida — 9:00 dan 18:00 gacha qabul qilinadi.",
-              "Siz bilan bog'lanamiz. Mutaxassis obyekt haqidagi ma'lumotlarni aniqlashtiradi va obyektga chiqish vaqtini kelishib oladi.",
-              "Obyektni ko'rish. Mutaxassislar tom yoki maydonni, soya tushishini va tarmoqqa ulanish imkoniyatini o'rganadi.",
-              "Bepul hisob-kitob. Stansiya quvvati va siz uchun tejash hisob-kitobini olasiz.",
-              "Shartnoma va qurilish. Shartlar sizga ma'qul bo'lsa, shartnoma imzolanadi, so'ng kompaniya o'z hisobidan stansiyani loyihalaydi, quradi va ishga tushiradi."
+              "Ariza qoldirasiz. Şu sahifadagi forma orqali yoki telefon qilib. Arizalar iş vaqtida — 9:00 dan 18:00 gaça qabul qilinadi.",
+              "Siz bilan boğlanamiz. Mutaxassis obyekt haqidagi ma'lumotlarni aniqlaştiradi va obyektga çiqiş vaqtini kelişib oladi.",
+              "Obyektni köriş. Mutaxassislar tom yoki maydonni, soya tuşişini va tarmoqqa ulaniş imkoniyatini örganadi.",
+              "Bepul hisob-kitob. Stansiya quvvati va siz uçun tejaş hisob-kitobini olasiz.",
+              "Şartnoma va quriliş. Şartlar sizga ma'qul bölsa, şartnoma imzolanadi, söng kompaniya öz hisobidan stansiyani loyihalaydi, quradi va işga tuşiradi."
             ]
           },
           {
             "type": "list",
             "items": [
-              "Ish tezroq ketishi uchun arizada nimalarni ko'rsatish kerak:",
+              "Iş tezroq ketişi uçun arizada nimalarni körsatiş kerak:",
               "obyekt manzili;",
-              "obyekt turi: korxona, savdo obyekti, maktab, shifoxona va hokazo;",
-              "oylik elektr sarfi taxminan qancha yoki so'nggi oylardagi hisoblar;",
-              "tom yoki maydonning surati (bo'lsa);",
-              "mas'ul shaxsning aloqa ma'lumotlari."
+              "obyekt turi: korxona, savdo obyekti, maktab, şifoxona va hokazo;",
+              "oylik elektr sarfi taxminan qança yoki sönggi oylardagi hisoblar;",
+              "tom yoki maydonning surati (bölsa);",
+              "mas'ul şaxsning aloqa ma'lumotlari."
             ]
           }
         ]
       },
       {
         "id": "whyUs",
-        "title": "Nega ariza qoldirish kerak",
+        "title": "Nega ariza qoldiriş kerak",
         "body": [
           {
             "type": "list",
             "items": [
-              "Bir so'm ham sarmoya yo'q: stansiyani kompaniya loyihalaydi, quradi va ishga tushiradi.",
-              "Tarmoq tarifidan arzon elektr — faqat haqiqatda foydalanganingiz uchun to'laysiz.",
-              "Yigirma yillik xizmat va ASKUE orqali onlayn monitoring shartnomaga kiritilgan.",
-              "Hech qanday majburiyat yuklamaydigan bepul hisob-kitob."
+              "Bir söm ham sarmoya yöq: stansiyani kompaniya loyihalaydi, quradi va işga tuşiradi.",
+              "Tarmoq tarifidan arzon elektr — faqat haqiqatda foydalanganingiz uçun tölaysiz.",
+              "Yigirma yillik xizmat va ASKUE orqali onlayn monitoring şartnomaga kiritilgan.",
+              "Heç qanday majburiyat yuklamaydigan bepul hisob-kitob."
             ]
           },
           {
             "type": "p",
-            "text": "Sizdan bitta qadam — ariza. Qolganini o'zimiz qilamiz."
+            "text": "Sizdan bitta qadam — ariza. Qolganini özimiz qilamiz."
           }
         ]
       },
       {
         "id": "cases",
-        "title": "Bu model kimlar uchun",
+        "title": "Bu model kimlar uçun",
         "body": [
           {
             "type": "list",
             "items": [
-              "Yashil Energiya stansiyalari mamlakatning turli hududlarida ijtimoiy obyektlarda, davlat muassasalarida va korxonalarda allaqachon ishlab turibdi. Model tomi yoki bo'sh maydoni bor va kunduzi sezilarli miqdorda elektr sarflaydigan obyektlarga mos keladi:",
-              "korxonalar va ishlab chiqarish sexlari;",
-              "sovutish uskunalari tunu kun ishlaydigan savdo markazlari va bozorlar;",
-              "nasoslari va sovutish omborlari bor fermer xo'jaliklari;",
-              "maktablar, kollejlar, shifoxonalar va boshqa davlat muassasalari;",
-              "yo'l bo'yidagi biznes."
+              "Yashil Energiya stansiyalari mamlakatning turli hududlarida ijtimoiy obyektlarda, davlat muassasalarida va korxonalarda allaqaçon işlab turibdi. Model tomi yoki böş maydoni bor va kunduzi sezilarli miqdorda elektr sarflaydigan obyektlarga mos keladi:",
+              "korxonalar va işlab çiqariş sexlari;",
+              "sovutiş uskunalari tunu kun işlaydigan savdo markazlari va bozorlar;",
+              "nasoslari va sovutiş omborlari bor fermer xöjaliklari;",
+              "maktablar, kollejlar, şifoxonalar va boşqa davlat muassasalari;",
+              "yöl böyidagi biznes."
             ]
           },
           {
             "type": "p",
-            "text": "Amalga oshirilgan obyektlar — saytning obyektlar bo'limida."
+            "text": "Amalga oşirilgan obyektlar — saytning obyektlar bölimida."
           }
         ]
       },
       {
         "id": "faq",
-        "title": "Ariza bo'yicha savollar",
+        "title": "Ariza böyiça savollar",
         "body": [
           {
             "type": "qa",
-            "q": "Kimlar ariza qoldirishi mumkin?",
-            "a": "Yuridik shaxslar: korxonalar, savdo markazlari va bozorlar, fermer xo'jaliklari, yo'l bo'yidagi biznes, shuningdek davlat va ijtimoiy muassasalar — maktablar, kollejlar, shifoxonalar."
+            "q": "Kimlar ariza qoldirişi mumkin?",
+            "a": "Yuridik şaxslar: korxonalar, savdo markazlari va bozorlar, fermer xöjaliklari, yöl böyidagi biznes, şuningdek davlat va ijtimoiy muassasalar — maktablar, kollejlar, şifoxonalar."
           },
           {
             "type": "qa",
             "q": "Ariza meni biror narsaga majbur qiladimi?",
-            "a": "Yo'q. Ariza va hisob-kitob bepul va hech qanday majburiyat yuklamaydi."
+            "a": "Yöq. Ariza va hisob-kitob bepul va heç qanday majburiyat yuklamaydi."
           },
           {
             "type": "qa",
-            "q": "Birinchi bosqichda qanday hujjatlar kerak?",
-            "a": "Dastlabki hisob-kitob uchun obyekt va uning iste'moli haqidagi ma'lumotlar kifoya. Shartnoma uchun kerakli hujjatlar ro'yxatini mutaxassislar keyingi bosqichda aytadi."
+            "q": "Birinçi bosqiçda qanday hujjatlar kerak?",
+            "a": "Dastlabki hisob-kitob uçun obyekt va uning iste'moli haqidagi ma'lumotlar kifoya. Şartnoma uçun kerakli hujjatlar röyxatini mutaxassislar keyingi bosqiçda aytadi."
           },
           {
             "type": "qa",
-            "q": "Tomimiz kichik. Ariza qoldirishga arziydimi?",
-            "a": "Ha. Stansiya uchun faqat tom emas, bo'sh maydon ham mos kelishi mumkin. Maydon va sharoitlarni mutaxassislarimiz baholaydi."
+            "q": "Tomimiz kiçik. Ariza qoldirişga arziydimi?",
+            "a": "Ha. Stansiya uçun faqat tom emas, böş maydon ham mos kelişi mumkin. Maydon va şaroitlarni mutaxassislarimiz baholaydi."
           },
           {
             "type": "qa",
-            "q": "Biz davlat muassasasimiz. Shartnoma qanday rasmiylashtiriladi?",
-            "a": "Davlat tashkilotlari bilan shartnomalar qonunchilikda belgilangan tartibda — g'aznachilikda ro'yxatdan o'tkazish va davlat xaridlari tartib-taomillari orqali rasmiylashtiriladi. Mutaxassislarimiz bu jarayonda yordam beradi."
+            "q": "Biz davlat muassasasimiz. Şartnoma qanday rasmiylaştiriladi?",
+            "a": "Davlat taşkilotlari bilan şartnomalar qonunçilikda belgilangan tartibda — ğaznaçilikda röyxatdan ötkaziş va davlat xaridlari tartib-taomillari orqali rasmiylaştiriladi. Mutaxassislarimiz bu jarayonda yordam beradi."
           },
           {
             "type": "qa",
-            "q": "Formadan tashqari qanday bog'lanish mumkin?",
-            "a": "Ish vaqtida — 9:00 dan 18:00 gacha — call-markazning +998 55 514 88 44 raqamiga (ofis qabulxonasi: +998 55 511 88 44) qo'ng'iroq qiling yoki info@yashil-energiya.uz manziliga yozing."
+            "q": "Formadan taşqari qanday boğlaniş mumkin?",
+            "a": "Iş vaqtida — 9:00 dan 18:00 gaça — call-markazning +998 55 514 88 44 raqamiga (ofis qabulxonasi: +998 55 511 88 44) qönğiroq qiling yoki info@yashil-energiya.uz manziliga yozing."
           }
         ]
       }
@@ -1126,118 +1126,118 @@
   "CeoPage": {
     "jobTitle": "Lavozimi",
     "email": "Elektron manzil",
-    "error": "Rahbariyat haqidagi ma'lumot vaqtincha mavjud emas.",
+    "error": "Rahbariyat haqidagi ma'lumot vaqtinça mavjud emas.",
     "hero": {
       "eyebrow": "Kompaniya rahbariyati",
       "title": "Kompaniya rahbariyati",
-      "subtitle": "Yashil Energiya rivojlanishi, raqamli transformatsiyasi va operatsion faoliyatini boshqarayotgan jamoa.",
+      "subtitle": "Yashil Energiya rivojlanişi, raqamli transformatsiyasi va operatsion faoliyatini boşqarayotgan jamoa.",
       "statsLabel": "Rahbariyat sahifasidagi asosiy ma'lumotlar",
       "statLeaders": "{count} rahbar",
-      "statFocus": "Qayta tiklanuvchi energiya, operatsion faoliyat va raqamli xizmatlar"
+      "statFocus": "Qayta tiklanuvçi energiya, operatsion faoliyat va raqamli xizmatlar"
     },
     "grid": {
       "label": "Rahbarlar jamoasi",
-      "title": "Barqaror infratuzilma, operatsion faoliyat va raqamli xizmatlarni rivojlantirish uchun mas'ul rahbariyat.",
-      "note": "Yashil Energiya moliya, operatsiyalar, muhandislik, xaridlar, xalqaro hamkorlik va raqamli transformatsiya yo'nalishlaridagi mutaxassislarni birlashtiradi.",
+      "title": "Barqaror infratuzilma, operatsion faoliyat va raqamli xizmatlarni rivojlantiriş uçun mas'ul rahbariyat.",
+      "note": "Yashil Energiya moliya, operatsiyalar, muhandislik, xaridlar, xalqaro hamkorlik va raqamli transformatsiya yönalişlaridagi mutaxassislarni birlaştiradi.",
       "heading": "Rahbarlar jamoasi"
     },
-    "ceoBadge": "Bosh ijrochi direktor",
-    "featuredNote": "O'zbekiston uchun ishonchli qayta tiklanuvchi energiya infratuzilmasi, operatsion samaradorlik va uzoq muddatli qiymatga yo'naltirilgan strategik rahbarlik.",
+    "ceoBadge": "Boş ijroçi direktor",
+    "featuredNote": "Özbekiston uçun işonçli qayta tiklanuvçi energiya infratuzilmasi, operatsion samaradorlik va uzoq muddatli qiymatga yönaltirilgan strategik rahbarlik.",
     "photoAlt": "{name} fotosurati",
     "positions": {
-      "ceo": "Bosh ijrochi direktor",
+      "ceo": "Boş ijroçi direktor",
       "cfo": "Moliyaviy direktor",
       "headCorporateServices": "Korporativ xizmatlar rahbari",
       "headOperations": "Operatsion faoliyat rahbari",
-      "directorService": "\"Yashil Energiya Servis\" MChJ direktori",
+      "directorService": "\"Yashil Energiya Servis\" MÇJ direktori",
       "headHr": "HR rahbari",
       "headCommercialOperations": "Tijorat operatsiyalari rahbari",
-      "headAccounting": "Buxgalteriya bo'limi rahbari",
-      "headProcurementContracts": "Xaridlar va shartnomalar bo'limi rahbari",
-      "headItDigitalization": "IT va raqamlashtirish rahbari",
+      "headAccounting": "Buxgalteriya bölimi rahbari",
+      "headProcurementContracts": "Xaridlar va şartnomalar bölimi rahbari",
+      "headItDigitalization": "IT va raqamlaştiriş rahbari",
       "headInternationalCooperation": "Xalqaro hamkorlik rahbari",
-      "headEngineeringManagement": "Muhandislik boshqaruvi departamenti rahbari"
+      "headEngineeringManagement": "Muhandislik boşqaruvi departamenti rahbari"
     }
   },
   "DocumentsPage": {
     "title": "Hujjatlar",
-    "direction1": "Qayta tiklanuvchi energiya manbalari",
+    "direction1": "Qayta tiklanuvçi energiya manbalari",
     "document1": {
-      "title": "O'zbekiston Respublikasi Prezidentining qarori, 16.02.2023 yildagi PQ-57-son \"2023 yilda qayta tiklanuvchi energiya manbalarini va energiya tejovchi texnologiyalarni joriy etishni jadallashtirish chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Prezidentining qarori, 16.02.2023 yildagi PQ-57-son \"2023 yilda qayta tiklanuvçi energiya manbalarini va energiya tejovçi texnologiyalarni joriy etişni jadallaştiriş çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/ru/docs/6385716"
     },
     "document2": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 29.09.2023 yildagi 515-son «Yashil energiya» sertifikatlari joriy etilishini kengaytirish va «yashil moliyalashtirish» mexanizmlarini takomillashtirish chora-tadbirlari to'g'risida",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 29.09.2023 yildagi 515-son «Yaşil energiya» sertifikatlari joriy etilişini kengaytiriş va «yaşil moliyalaştiriş» mexanizmlarini takomillaştiriş çora-tadbirlari töğrisida",
       "url": "https://lex.uz/uz/docs/6623306"
     },
     "document3": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 08.01.2024 yildagi 13-son \"Qayta tiklanuvchi energiya manbalari asosida energiya taminotini tashkil etish sohasini tartibga solish va rivojlantirish to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 08.01.2024 yildagi 13-son \"Qayta tiklanuvçi energiya manbalari asosida energiya taminotini taşkil etiş sohasini tartibga soliş va rivojlantiriş töğrisida\"",
       "url": "https://lex.uz/docs/6747020"
     },
     "document4": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 14.06.2023 yildagi 247-son \"Jismoniy shaxslar va tadbirkorlik subektlari tomonidan qayta tiklanuvchi energiya manbalaridan foydalangan holda ishlab chiqarilgan elektr energiyasining ehtiyojdan ortiqcha qismini sotish tartibini belgilash to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 14.06.2023 yildagi 247-son \"Jismoniy şaxslar va tadbirkorlik subektlari tomonidan qayta tiklanuvçi energiya manbalaridan foydalangan holda işlab çiqarilgan elektr energiyasining ehtiyojdan ortiqça qismini sotiş tartibini belgilaş töğrisida\"",
       "url": "https://lex.uz/ru/docs/6498473"
     },
     "document5": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 05.10.2022 yildagi 568-son \"Aholining mahalliy ishlab chiqaruvchilar tomonidan ishlab chiqarilgan qayta tiklanuvchi energiya manbalarining qurilmalarini xarid qilish xarajatlarining bir qismini kompensasiya qilish yoki bo'lib-bo'lib to'lagan holda sotib olish tartibi to'g'risidagi nizomni tasdiqlash haqida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 05.10.2022 yildagi 568-son \"Aholining mahalliy işlab çiqaruvçilar tomonidan işlab çiqarilgan qayta tiklanuvçi energiya manbalarining qurilmalarini xarid qiliş xarajatlarining bir qismini kompensasiya qiliş yoki bölib-bölib tölagan holda sotib oliş tartibi töğrisidagi nizomni tasdiqlaş haqida\"",
       "url": "https://lex.uz/ru/docs/6225945"
     },
     "document6": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 21.09.2022 yildagi 518-son \"Qayta tiklanuvchi energiya manbalari qurilmalarini ishlab chiqarishni jadallashtirish to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 21.09.2022 yildagi 518-son \"Qayta tiklanuvçi energiya manbalari qurilmalarini işlab çiqarişni jadallaştiriş töğrisida\"",
       "url": "https://lex.uz/ru/docs/6201421"
     },
     "document7": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 23.07.2020 yildagi 452-son \"Qayta tiklanuvchi energiya manbalari qurilmalarining va ulardan ishlab chiqariladigan energiyaning davlat hisobini yuritish chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 23.07.2020 yildagi 452-son \"Qayta tiklanuvçi energiya manbalari qurilmalarining va ulardan işlab çiqariladigan energiyaning davlat hisobini yuritiş çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/docs/4909794"
     },
     "document8": {
-      "title": "O'zbekiston Respublikasi Prezidentining qarori, 22.08.2019 yildagi PQ-4422-son \"Iqtisodiyot tarmoqlari va ijtimoiy sohaning energiya samaradorligini oshirish, energiya tejovchi texnologiyalarni joriy etish va qayta tiklanuvchi energiya manbalarini rivojlantirishning tezkor chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Prezidentining qarori, 22.08.2019 yildagi PQ-4422-son \"Iqtisodiyot tarmoqlari va ijtimoiy sohaning energiya samaradorligini oşiriş, energiya tejovçi texnologiyalarni joriy etiş va qayta tiklanuvçi energiya manbalarini rivojlantirişning tezkor çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/ru/docs/4486125"
     },
     "document9": {
-      "title": "O'zbekiston Respublikasining Qonuni, 21.05.2019 yildagi O'RQ-539-son \"Qayta tiklanuvchi energiya manbalaridan foydalanish to'g'risida\"",
+      "title": "Özbekiston Respublikasining Qonuni, 21.05.2019 yildagi ÖRQ-539-son \"Qayta tiklanuvçi energiya manbalaridan foydalaniş töğrisida\"",
       "url": "https://lex.uz/docs/4346831"
     },
     "document10": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 08.08.2018 yildagi 633-son \"Fotoelektr stansiyalarni tashkil etish uchun qayta tiklanuvchi energiya manbalarini rivojlantirish va xususiy investisiyalarni jalb qilish chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 08.08.2018 yildagi 633-son \"Fotoelektr stansiyalarni taşkil etiş uçun qayta tiklanuvçi energiya manbalarini rivojlantiriş va xususiy investisiyalarni jalb qiliş çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/ru/docs/3860088"
     },
     "document11": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 24.08.2024 yildagi 528-son \"Qayta tiklanuvchi elektr manbalarini yagona elektr energetika tarmog'iga ulash tartibi soddalashtirilishi munosabati bilan Vazirlar Mahkamasining ayrim qarorlariga o'zgartirish va qo'shimchalar kiritish to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 24.08.2024 yildagi 528-son \"Qayta tiklanuvçi elektr manbalarini yagona elektr energetika tarmoğiga ulaş tartibi soddalaştirilişi munosabati bilan Vazirlar Mahkamasining ayrim qarorlariga özgartiriş va qöşimçalar kiritiş töğrisida\"",
       "url": "https://lex.uz/uz/docs/7082025"
     },
     "document12": {
-      "title": "O'zbekiston Respublikasining Qonuni, 07.08.2024 yildagi O'RQ-940-son \"Energiyani tejash, undan oqilona foydalanish va energiya samaradorligini oshirish to'g'risida\"",
+      "title": "Özbekiston Respublikasining Qonuni, 07.08.2024 yildagi ÖRQ-940-son \"Energiyani tejaş, undan oqilona foydalaniş va energiya samaradorligini oşiriş töğrisida\"",
       "url": "https://lex.uz/ru/docs/7052085"
     },
     "document13": {
-      "title": "O'zbekiston Respublikasi Prezidentining Farmoni , 09.09.2022 yildagi PF-220-son \"Energiya tejovchi texnologiyalarni joriy qilish va kichik quvvatli qayta tiklanuvchi energiya manbalarini rivojlantirish bo'yicha qo'shimcha chora-tadbirlar to'g'risida\"",
+      "title": "Özbekiston Respublikasi Prezidentining Farmoni , 09.09.2022 yildagi PF-220-son \"Energiya tejovçi texnologiyalarni joriy qiliş va kiçik quvvatli qayta tiklanuvçi energiya manbalarini rivojlantiriş böyiça qöşimça çora-tadbirlar töğrisida\"",
       "url": "https://lex.uz/uz/docs/6189000"
     },
     "direction2": "Mikro GES",
     "mgDoc1": {
-      "title": "O'zbekiston Respublikasi Prezidentining Farmoni , 09.09.2022 yildagi PF-220-son \"Energiya tejovchi texnologiyalarni joriy qilish va kichik quvvatli qayta tiklanuvchi energiya manbalarini rivojlantirish bo'yicha qo'shimcha chora-tadbirlar to'g'risida\"",
+      "title": "Özbekiston Respublikasi Prezidentining Farmoni , 09.09.2022 yildagi PF-220-son \"Energiya tejovçi texnologiyalarni joriy qiliş va kiçik quvvatli qayta tiklanuvçi energiya manbalarini rivojlantiriş böyiça qöşimça çora-tadbirlar töğrisida\"",
       "url": "https://www.lex.uz/ru/docs/6189000"
     },
-    "direction3": "Elektromobillarni quvvatlash stansiyasi",
+    "direction3": "Elektromobillarni quvvatlaş stansiyasi",
     "chsDoc1": {
-      "title": "O'zbekiston Respublikasi Prezidentining qarori, 19.12.2022 yildagi PQ-444-son \"Elektromobillardan foydalanish infratuzilmasini kengaytirish chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Prezidentining qarori, 19.12.2022 yildagi PQ-444-son \"Elektromobillardan foydalaniş infratuzilmasini kengaytiriş çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/uz/docs/6316592"
     },
     "chsDoc2": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 01.11.2024 yildagi 732-son \"Respublikada 2024-2025 yillarda elektromobillardan foydalanish infratuzilmasini kengaytirishning qo'shimcha chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 01.11.2024 yildagi 732-son \"Respublikada 2024-2025 yillarda elektromobillardan foydalaniş infratuzilmasini kengaytirişning qöşimça çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/docs/7188979"
     },
     "chsDoc3": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 31.08.2021 yildagi 555-son \"Yuridik va jismoniy shaxslarni elektr tarmoqlariga ulash bo'yicha davlat xizmatlari ko'rsatishning mamuriy reglamentini tasdiqlash to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 31.08.2021 yildagi 555-son \"Yuridik va jismoniy şaxslarni elektr tarmoqlariga ulaş böyiça davlat xizmatlari körsatişning mamuriy reglamentini tasdiqlaş töğrisida\"",
       "url": "https://lex.uz/uz/docs/5614095"
     },
     "chsDoc4": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 31.05.2024 yildagi 319-son \"Elektr energiyasi va tabiiy gazdan foydalanish qoidalarini tasdiqlash to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 31.05.2024 yildagi 319-son \"Elektr energiyasi va tabiiy gazdan foydalaniş qoidalarini tasdiqlaş töğrisida\"",
       "url": "https://lex.uz/docs/6954979"
     },
     "chsDoc5": {
-      "title": "O'zbekiston Respublikasi Vazirlar Mahkamasining qarori, 03.08.2021 yildagi 485-son \"Ko'chma savdo faoliyatiga zamonaviy axborot texnologiyalarini yanada keng joriy etish hamda savdo avtomati orqali chakana savdo faoliyatini tartibga solish chora-tadbirlari to'g'risida\"",
+      "title": "Özbekiston Respublikasi Vazirlar Mahkamasining qarori, 03.08.2021 yildagi 485-son \"Köçma savdo faoliyatiga zamonaviy axborot texnologiyalarini yanada keng joriy etiş hamda savdo avtomati orqali çakana savdo faoliyatini tartibga soliş çora-tadbirlari töğrisida\"",
       "url": "https://lex.uz/uz/docs/5546373"
     },
     "chsPublicOffer": {
@@ -1246,23 +1246,23 @@
   },
   "TendersPage": {
     "title": "Xaridlar",
-    "intro": "Bu yerda kompaniyaning xarid protseduralari va tenderlari e'lon qilinishiga qarab joylashtiriladi.",
+    "intro": "Bu yerda kompaniyaning xarid protseduralari va tenderlari e'lon qilinişiga qarab joylaştiriladi.",
     "generalLabel": "Umumiy xaridlar",
     "tendersCount": "Tenderlar: {count}",
     "more": "Batafsil",
-    "tabNotice": "Bildirishnoma",
+    "tabNotice": "Bildirişnoma",
     "tabTenders": "Tenderlar",
-    "noticeTitle": "Xaridlar to'g'risida umumiy bildirishnoma",
+    "noticeTitle": "Xaridlar töğrisida umumiy bildirişnoma",
     "tendersTitle": "Tenderlar",
     "colTender": "Tender",
     "colStatus": "Holati",
     "colDeadline": "Muddat",
     "colDocs": "Hujjatlar",
-    "download": "Yuklab olish",
+    "download": "Yuklab oliş",
     "noAttachment": "—",
-    "breadcrumbAria": "Yo'l xaritasi",
+    "breadcrumbAria": "Yöl xaritasi",
     "status": {
-      "open": "Ochiq",
+      "open": "Oçiq",
       "closed": "Yopiq",
       "completed": "Yakunlangan"
     }
@@ -1270,8 +1270,8 @@
   "Footer": {
     "legalNav": "Yuridik hujjatlar",
     "publicOfferChargingStations": "Charging Stations ommaviy ofertasi",
-    "mission": "O'zbekistonning qayta tiklanuvchi energetika bo'yicha operatori — quyosh fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlash infratuzilmasi.",
-    "rights": "Barcha huquqlar himoyalangan",
+    "mission": "Özbekistonning qayta tiklanuvçi energetika böyiça operatori — quyoş fotoelektr stansiyalari, mikro GES va elektromobillarni quvvatlaş infratuzilmasi.",
+    "rights": "Barça huquqlar himoyalangan",
     "backToTop": "Yuqoriga",
     "sections": {
       "company": "Kompaniya",
@@ -1280,31 +1280,31 @@
     }
   },
   "LocaleSwitcher": {
-    "label": "Tilni o'zgartirish",
+    "label": "Tilni özgartiriş",
     "uz": "UZ",
     "ru": "RU",
     "en": "EN"
   },
   "PlantDetail": {
-    "heroTitle": "QFESlar ro'yxati",
+    "heroTitle": "QFESlar röyxati",
     "location": "Manzil",
     "power": "Quvvat",
-    "gridConnection": "O'rnatilgan vaqti",
-    "averageAnnualProduction": "O'rtacha yillik ishlab chiqarish",
-    "coalSaved": "Tejalgan ko'mir",
+    "gridConnection": "Örnatilgan vaqti",
+    "averageAnnualProduction": "Örtaça yillik işlab çiqariş",
+    "coalSaved": "Tejalgan kömir",
     "co2Saved": "Tejalgan CO₂ gazlari",
     "treesSaved": "Saqlab qolingan daraxtlar",
-    "backToList": "Ro'yxatga qaytish",
-    "breadcrumbsLabel": "Yo'l ko'rsatkichi",
-    "breadcrumbHome": "Bosh sahifa",
-    "statusOperating": "Ishlamoqda",
+    "backToList": "Röyxatga qaytiş",
+    "breadcrumbsLabel": "Yöl körsatkiçi",
+    "breadcrumbHome": "Boş sahifa",
+    "statusOperating": "Işlamoqda",
     "techTitle": "Texnik xususiyatlar",
-    "locationTitle": "Joylashuv",
-    "openInMaps": "Google Maps'da ochish",
+    "locationTitle": "Joylaşuv",
+    "openInMaps": "Google Maps'da oçiş",
     "ecoTitle": "Ekologik samara",
-    "ecoNote": "Ko'rsatkichlar stansiyaning o'rtacha yillik ishlab chiqarishi asosida hisoblangan.",
-    "otherPlants": "Boshqa stansiyalar",
-    "allPlants": "Barcha QFESlar",
+    "ecoNote": "Körsatkiçlar stansiyaning örtaça yillik işlab çiqarişi asosida hisoblangan.",
+    "otherPlants": "Boşqa stansiyalar",
+    "allPlants": "Barça QFESlar",
     "unitKw": "kVt",
     "unitKwh": "kVt·soat",
     "unitTons": "t",
@@ -1312,92 +1312,92 @@
     "gallery": {
       "label": "Fotogalereya",
       "photoAlt": "{title} — {number}-surat",
-      "openPhoto": "{total} tadan {number}-suratni ochish",
-      "goToPhoto": "{number}-suratga o'tish"
+      "openPhoto": "{total} tadan {number}-suratni oçiş",
+      "goToPhoto": "{number}-suratga ötiş"
     }
   },
   "VacanciesPage": {
-    "title": "Bo'sh ish o'rinlari",
-    "detail": "Ish tafsilotlari",
+    "title": "Böş iş örinlari",
+    "detail": "Iş tafsilotlari",
     "positionTitle": "Lavozim nomi",
     "references": "Ma'lumotnoma",
     "descriptionTitle": "Tavsif",
     "attachments": "Ilovalar",
-    "openPositions": "Ochiq vakansiyalar",
-    "subtitle": "Lavozimni tanlang va talablar hamda tafsilotlarni ko'ring.",
-    "noReferences": "Ma'lumotnoma yo'q",
-    "emptyTitle": "Hozircha bo'sh ish o'rinlari yo'q",
-    "emptyText": "Keyinroq qayta tekshiring."
+    "openPositions": "Oçiq vakansiyalar",
+    "subtitle": "Lavozimni tanlang va talablar hamda tafsilotlarni köring.",
+    "noReferences": "Ma'lumotnoma yöq",
+    "emptyTitle": "Hozirça böş iş örinlari yöq",
+    "emptyText": "Keyinroq qayta tekşiring."
   },
   "TheArticlesList": {
     "heroTitle": "Maqolalar",
     "title": "Maqolalar",
-    "linkTitle": "Barcha maqolalar",
-    "lastArticlesTitle": "So'nggi maqolalar",
-    "link": "Batafsil o'qish"
+    "linkTitle": "Barça maqolalar",
+    "lastArticlesTitle": "Sönggi maqolalar",
+    "link": "Batafsil öqiş"
 ,
-    "ogCta": "O'qish"
+    "ogCta": "Öqiş"
   },
   "NotFoundPage": {
     "title": "Sahifa topilmadi",
-    "description": "Sahifa ko'chirilgan yoki manzil noto'g'ri kiritilgan bo'lishi mumkin. Bosh sahifaga qaytib, davom eting.",
-    "home": "Bosh sahifaga o'tish",
+    "description": "Sahifa köçirilgan yoki manzil notöğri kiritilgan bölişi mumkin. Boş sahifaga qaytib, davom eting.",
+    "home": "Boş sahifaga ötiş",
     "back": "Orqaga",
-    "quickLinksLabel": "Asosiy bo'limlar",
+    "quickLinksLabel": "Asosiy bölimlar",
     "projects": "Loyihalar",
     "contacts": "Kontaktlar",
-    "homeShort": "Bosh sahifa"
+    "homeShort": "Boş sahifa"
   },
   "SearchPage": {
-    "title": "Sayt bo'yicha qidiruv",
-    "label": "Sayt bo'yicha qidirish",
-    "placeholder": "Qidirish",
-    "submit": "Qidirish",
-    "results": "“{query}” bo'yicha {count} ta natija",
-    "empty": "“{query}” bo'yicha natija topilmadi",
+    "title": "Sayt böyiça qidiruv",
+    "label": "Sayt böyiça qidiriş",
+    "placeholder": "Qidiriş",
+    "submit": "Qidiriş",
+    "results": "“{query}” böyiça {count} ta natija",
+    "empty": "“{query}” böyiça natija topilmadi",
     "types": {
       "page": "Sahifa"
     },
     "pages": {
       "about": {
         "title": "Biz haqimizda",
-        "description": "Kompaniya profili, missiyasi, faoliyati, rivojlanish bosqichlari, yutuqlarimiz va hamkorlari."
+        "description": "Kompaniya profili, missiyasi, faoliyati, rivojlaniş bosqiçlari, yutuqlarimiz va hamkorlari."
       },
       "ceo": {
         "title": "Rahbariyat",
-        "description": "Yashil Energiya rahbariyati va boshqaruv jamoasi."
+        "description": "Yashil Energiya rahbariyati va boşqaruv jamoasi."
       },
       "news": {
         "title": "Yangiliklar",
-        "description": "Yashil Energiya kompaniyasining so'nggi yangiliklari va e'lonlari."
+        "description": "Yashil Energiya kompaniyasining sönggi yangiliklari va e'lonlari."
       },
       "articles": {
         "title": "Maqolalar",
-        "description": "Qayta tiklanuvchi energiya va yashil texnologiyalar haqidagi maqolalar."
+        "description": "Qayta tiklanuvçi energiya va yaşil texnologiyalar haqidagi maqolalar."
       },
       "procurements": {
         "title": "Xaridlar",
         "description": "Tender va xarid e'lonlari."
       },
       "solarpanels": {
-        "title": "Quyosh panellari",
-        "description": "Quyosh fotoelektr stansiyalari bo'yicha yechimlar."
+        "title": "Quyoş panellari",
+        "description": "Quyoş fotoelektr stansiyalari böyiça yeçimlar."
       },
       "microges": {
         "title": "Mikro GES",
         "description": "Mikro gidroelektr stansiyalari loyihalari va xizmatlari."
       },
       "chargingstation": {
-        "title": "Quvvatlash stansiyalari",
-        "description": "Elektromobillarni quvvatlash infratuzilmasi."
+        "title": "Quvvatlaş stansiyalari",
+        "description": "Elektromobillarni quvvatlaş infratuzilmasi."
       },
       "installationRequest": {
-        "title": "O'rnatish obyektiga qanday aylanish mumkin",
-        "description": "Quyosh stansiyasini o'rnatish uchun ariza tartibi, kerakli hujjatlar va kontakt."
+        "title": "Örnatiş obyektiga qanday aylaniş mumkin",
+        "description": "Quyoş stansiyasini örnatiş uçun ariza tartibi, kerakli hujjatlar va kontakt."
       },
       "plants": {
-        "title": "QFESlar ro'yxati",
-        "description": "Fotoelektr stansiyalari, quvvati va joylashuvi."
+        "title": "QFESlar röyxati",
+        "description": "Fotoelektr stansiyalari, quvvati va joylaşuvi."
       },
       "documents": {
         "title": "Hujjatlar",
@@ -1405,11 +1405,11 @@
       },
       "contacts": {
         "title": "Kontaktlar",
-        "description": "Manzil, telefon raqami va bo'limlar kontaktlari."
+        "description": "Manzil, telefon raqami va bölimlar kontaktlari."
       },
       "vacancies": {
-        "title": "Bo'sh ish o'rinlari",
-        "description": "Ochiq vakansiyalar va ularning tafsilotlari."
+        "title": "Böş iş örinlari",
+        "description": "Oçiq vakansiyalar va ularning tafsilotlari."
       }
     }
   },
@@ -1421,16 +1421,16 @@
     "unitKwh": "kVt·soat",
     "unitGwh": "GVt·soat",
     "unitTons": "t",
-    "productionLabel": "Yillik ishlab chiqarish",
+    "productionLabel": "Yillik işlab çiqariş",
     "co2Label": "CO₂ kamaytirildi"
   },
   "PlantsPage": {
     "summary": {
-      "label": "Portfel bo'yicha xulosa",
+      "label": "Portfel böyiça xulosa",
       "plantsLabel": "Jami stansiyalar",
-      "powerLabel": "O'rnatilgan quvvat",
-      "productionLabel": "Yillik ishlab chiqarish",
-      "co2Label": "CO₂ kamaytirish",
+      "powerLabel": "Örnatilgan quvvat",
+      "productionLabel": "Yillik işlab çiqariş",
+      "co2Label": "CO₂ kamaytiriş",
       "unitMw": "MVt",
       "unitKw": "kVt",
       "unitGwh": "GVt·soat",
@@ -1440,49 +1440,49 @@
       "panelLabel": "Stansiya filtrlari",
       "toggle": "Filtrlar",
       "searchLabel": "Qidiruv",
-      "searchPlaceholder": "Nomi bo'yicha qidirish…",
+      "searchPlaceholder": "Nomi böyiça qidiriş…",
       "regionLabel": "Hudud",
-      "regionAll": "Barcha hududlar",
-      "sortLabel": "Saralash",
+      "regionAll": "Barça hududlar",
+      "sortLabel": "Saralaş",
       "sort_default": "Odatiy",
-      "sort_powerDesc": "Quvvat: kamayish tartibida",
-      "sort_powerAsc": "Quvvat: o'sish tartibida",
+      "sort_powerDesc": "Quvvat: kamayiş tartibida",
+      "sort_powerAsc": "Quvvat: ösiş tartibida",
       "sort_date": "Avval yangilari",
-      "sort_name": "Nomi bo'yicha",
+      "sort_name": "Nomi böyiça",
       "chipSearch": "Qidiruv: {query}",
-      "reset": "Filtrlarni tozalash",
+      "reset": "Filtrlarni tozalaş",
       "resultCount": "Topilgan stansiyalar: {count}",
-      "emptyTitle": "Hech narsa topilmadi"
+      "emptyTitle": "Heç narsa topilmadi"
     }
   },
   "CalculatorPage": {
     "eyebrow": "Onlayn kalkulyator",
-    "title": "Quyosh stansiyasi kalkulyatori",
-    "lead": "Elektr energiyasi sarfini baholang, quyosh stansiyasi quvvatini tanlang va O'zbekiston tariflari hamda netto-billing qoidalari asosida tejamkorlik va qoplanish muddatini hisoblang.",
+    "title": "Quyoş stansiyasi kalkulyatori",
+    "lead": "Elektr energiyasi sarfini baholang, quyoş stansiyasi quvvatini tanlang va Özbekiston tariflari hamda netto-billing qoidalari asosida tejamkorlik va qoplaniş muddatini hisoblang.",
     "steps": {
-      "segment": "Iste'molchi turi",
+      "segment": "Iste'molçi turi",
       "consumption": "Elektr energiyasi sarfi",
       "region": "Hudud",
       "parameters": "Stansiya parametrlari"
     },
     "segment": {
-      "residential": "Maishiy",
+      "residential": "Maişiy",
       "commercial": "Biznes"
     },
     "mode": {
       "consumption": "Sarfni bilaman",
-      "appliances": "Jihozlar bo'yicha hisoblash"
+      "appliances": "Jihozlar böyiça hisoblaş"
     },
     "fields": {
       "monthlyConsumption": "Oylik sarf",
       "region": "Viloyat / hudud",
-      "coverage": "Sarfni qoplash",
-      "solarHouseProgram": "«Quyoshli uy» dasturi ishtirokchisi (ortiqcha energiya uchun 1000 so'm/kVt·soat subsidiya)",
+      "coverage": "Sarfni qoplaş",
+      "solarHouseProgram": "«Quyoşli uy» dasturi iştirokçisi (ortiqça energiya uçun 1000 söm/kVt·soat subsidiya)",
       "includeBESS": "Akkumulyator tizimi (BESS) bilan",
       "estimatedConsumption": "Hisoblangan sarf: {value} oyiga",
       "moreInfo": "Batafsil",
-      "solarHouseInfoTitle": "«Quyoshli uy» dasturi",
-      "solarHouseInfo": "Quyosh panellarini o'rnatuvchi aholini qo'llab-quvvatlash bo'yicha davlat dasturi: ishtirokchilarga tarmoqqa berilgan har bir kVt·soat ortiqcha energiya uchun davlat byudjetidan 1000 so'm subsidiya to'lanadi. Har bir xonadon uchun 50 kVt gacha quvvatdagi qurilmalarga tatbiq etiladi."
+      "solarHouseInfoTitle": "«Quyoşli uy» dasturi",
+      "solarHouseInfo": "Quyoş panellarini örnatuvçi aholini qöllab-quvvatlaş böyiça davlat dasturi: iştirokçilarga tarmoqqa berilgan har bir kVt·soat ortiqça energiya uçun davlat byudjetidan 1000 söm subsidiya tölanadi. Har bir xonadon uçun 50 kVt gaça quvvatdagi qurilmalarga tatbiq etiladi."
     },
     "appliancesTable": {
       "name": "Jihoz",
@@ -1490,43 +1490,43 @@
       "hours": "Soat/kun",
       "qty": "Soni",
       "customName": "Jihoz nomi",
-      "remove": "O'chirish",
-      "addPreset": "+ Ro'yxatdan jihoz qo'shish",
-      "addCustom": "O'z jihozim"
+      "remove": "Öçiriş",
+      "addPreset": "+ Röyxatdan jihoz qöşiş",
+      "addCustom": "Öz jihozim"
     },
     "appliances": {
-      "fridge": "Muzlatgich",
+      "fridge": "Muzlatgiç",
       "ac": "Konditsioner",
-      "washingMachine": "Kir yuvish mashinasi",
+      "washingMachine": "Kir yuviş maşinasi",
       "tv": "Televizor",
-      "lighting": "Yoritish",
-      "waterHeater": "Suv isitgich",
+      "lighting": "Yoritiş",
+      "waterHeater": "Suv isitgiç",
       "computer": "Kompyuter",
-      "microwave": "Mikroto'lqinli pech",
-      "kettle": "Elektr choynak",
+      "microwave": "Mikrotölqinli peç",
+      "kettle": "Elektr çoynak",
       "pump": "Nasos",
-      "officeLighting": "Ofis yoritishi",
+      "officeLighting": "Ofis yoritişi",
       "officeAc": "Ofis konditsioneri",
-      "workstations": "Ish o'rinlari (kompyuterlar)",
+      "workstations": "Iş örinlari (kompyuterlar)",
       "serverRoom": "Server xonasi",
-      "refrigeration": "Sovutish jihozlari",
-      "productionLine": "Ishlab chiqarish liniyasi"
+      "refrigeration": "Sovutiş jihozlari",
+      "productionLine": "Işlab çiqariş liniyasi"
     },
     "regions": {
-      "tashkentCity": "Toshkent (shahar)",
-      "tashkent": "Toshkent viloyati",
+      "tashkentCity": "Toşkent (şahar)",
+      "tashkent": "Toşkent viloyati",
       "andijan": "Andijon viloyati",
       "bukhara": "Buxoro viloyati",
       "jizzakh": "Jizzax viloyati",
-      "kashkadarya": "Qashqadaryo viloyati",
+      "kashkadarya": "Qaşqadaryo viloyati",
       "navoi": "Navoiy viloyati",
       "namangan": "Namangan viloyati",
       "samarkand": "Samarqand viloyati",
       "surkhandarya": "Surxondaryo viloyati",
       "syrdarya": "Sirdaryo viloyati",
-      "fergana": "Farg'ona viloyati",
+      "fergana": "Farğona viloyati",
       "khorezm": "Xorazm viloyati",
-      "karakalpakstan": "Qoraqalpog'iston Respublikasi"
+      "karakalpakstan": "Qoraqalpoğiston Respublikasi"
     },
     "months": {
       "jan": "Yan",
@@ -1543,7 +1543,7 @@
       "dec": "Dek"
     },
     "units": {
-      "sum": "so'm",
+      "sum": "söm",
       "kwh": "kVt·soat",
       "kwhMonth": "kVt·soat/oy",
       "kw": "kVt",
@@ -1556,104 +1556,104 @@
       "area": "Massiv maydoni",
       "inverterThreePhase": "Invertor (3 faza)",
       "inverterSinglePhase": "Invertor (1 faza)",
-      "annualGeneration": "Yillik ishlab chiqarish",
-      "generation": "Ishlab chiqarish",
+      "annualGeneration": "Yillik işlab çiqariş",
+      "generation": "Işlab çiqariş",
       "consumption": "Sarf",
-      "chartTitle": "Oylar bo'yicha ishlab chiqarish va sarf",
+      "chartTitle": "Oylar böyiça işlab çiqariş va sarf",
       "monthlySavings": "Oylik tejamkorlik",
       "annualSavings": "Yillik tejamkorlik",
       "systemCost": "Stansiya narxi",
-      "payback": "Qoplanish",
+      "payback": "Qoplaniş",
       "paybackYears": "{years} yil",
-      "cta": "Aniq hisob-kitob olish",
+      "cta": "Aniq hisob-kitob oliş",
       "breakdownHint": "Oylik tafsilot"
     },
     "warnings": {
-      "solarHouseCap": "Quvvat 50 kVt dan oshadi — «Quyoshli uy» subsidiyasi bu chegaradan yuqorisiga tatbiq etilmaydi.",
-      "taxIncentiveCap": "Quvvat 100 kVt dan yuqori — 3 yillik soliq imtiyozlari 100 kVt gacha amal qiladi; BESS ≥25% bo'lsa muddat 10 yilgacha uzaytiriladi.",
-      "gridRegistration": "Quvvat 300 kVt va undan yuqori — tarmoqqa ulashdan oldin qurilma Energetika vazirligida ro'yxatdan o'tkazilishi shart."
+      "solarHouseCap": "Quvvat 50 kVt dan oşadi — «Quyoşli uy» subsidiyasi bu çegaradan yuqorisiga tatbiq etilmaydi.",
+      "taxIncentiveCap": "Quvvat 100 kVt dan yuqori — 3 yillik soliq imtiyozlari 100 kVt gaça amal qiladi; BESS ≥25% bölsa muddat 10 yilgaça uzaytiriladi.",
+      "gridRegistration": "Quvvat 300 kVt va undan yuqori — tarmoqqa ulaşdan oldin qurilma Energetika vazirligida röyxatdan ötkazilişi şart."
     },
-    "disclaimer": "Hisob-kitob taxminiy xarakterga ega (10–20% xatolik). Aniq konfiguratsiya mutaxassis chiqib, obyekt tahlil qilingandan so'ng belgilanadi.",
+    "disclaimer": "Hisob-kitob taxminiy xarakterga ega (10–20% xatolik). Aniq konfiguratsiya mutaxassis çiqib, obyekt tahlil qilingandan söng belgilanadi.",
     "breakdown": {
       "month": "Oy",
       "billWithoutPV": "QFESsiz xarajat",
-      "generation": "Ishlab chiqarish",
-      "export": "Tarmoqqa berish",
+      "generation": "Işlab çiqariş",
+      "export": "Tarmoqqa beriş",
       "savings": "Tejamkorlik",
       "total": "Yillik jami",
-      "unitsNote": "Summalar so'mda, ishlab chiqarish va berish kVt·soatda."
+      "unitsNote": "Summalar sömda, işlab çiqariş va beriş kVt·soatda."
     },
     "leadForm": {
       "title": "Aniq hisob-kitobga ariza",
-      "subtitle": "Kontakt ma'lumotlaringizni qoldiring — mutaxassis siz bilan bog'lanib, stansiyaning aniq hisob-kitobini tayyorlaydi.",
-      "confirmSubtitle": "Ariza qayta ishlash uchun uzatiladigan parametrlarni tekshiring.",
+      "subtitle": "Kontakt ma'lumotlaringizni qoldiring — mutaxassis siz bilan boğlanib, stansiyaning aniq hisob-kitobini tayyorlaydi.",
+      "confirmSubtitle": "Ariza qayta işlaş uçun uzatiladigan parametrlarni tekşiring.",
       "fields": {
-        "name": "F.I.Sh.",
-        "phone": "Bog'lanish uchun telefon",
+        "name": "F.I.Ş.",
+        "phone": "Boğlaniş uçun telefon",
         "email": "Email",
         "optional": "(ixtiyoriy)"
       },
       "next": "Keyingi",
       "back": "Orqaga",
-      "submit": "Arizani yuborish",
+      "submit": "Arizani yuboriş",
       "submitting": "Yuborilmoqda…",
-      "close": "Yopish",
-      "consentNote": "Arizani qayta ishlash uchun quyidagi hisob-kitob ma'lumotlarini uzatishga rozilik beraman:",
+      "close": "Yopiş",
+      "consentNote": "Arizani qayta işlaş uçun quyidagi hisob-kitob ma'lumotlarini uzatişga rozilik beraman:",
       "review": {
-        "consumerType": "Iste'molchi turi",
+        "consumerType": "Iste'molçi turi",
         "annualConsumption": "Yillik sarf",
         "region": "Hudud",
-        "coverage": "Sarfni qoplash",
+        "coverage": "Sarfni qoplaş",
         "bess": "Akkumulyator tizimi (BESS)",
         "yes": "Ha",
-        "no": "Yo'q"
+        "no": "Yöq"
       },
       "errors": {
-        "required": "Ushbu maydonni to'ldiring",
-        "emailInvalid": "Email noto'g'ri",
+        "required": "Uşbu maydonni töldiring",
+        "emailInvalid": "Email notöğri",
         "captchaRequired": "Robot emasligingizni tasdiqlang",
-        "verificationUnavailable": "Tekshiruv mavjud emas. Keyinroq urinib ko'ring.",
-        "submitError": "Arizani yuborib bo'lmadi. Qayta urinib ko'ring."
+        "verificationUnavailable": "Tekşiruv mavjud emas. Keyinroq urinib köring.",
+        "submitError": "Arizani yuborib bölmadi. Qayta urinib köring."
       },
       "success": {
         "title": "Ariza yuborildi!",
-        "text": "Rahmat! Tafsilotlarni aniqlashtirish va aniq hisob-kitobni tayyorlash uchun tez orada siz bilan bog'lanamiz.",
-        "newCalculation": "Yangi stansiyani hisoblash"
+        "text": "Rahmat! Tafsilotlarni aniqlaştiriş va aniq hisob-kitobni tayyorlaş uçun tez orada siz bilan boğlanamiz.",
+        "newCalculation": "Yangi stansiyani hisoblaş"
       }
     }
   },
   "Assistant": {
-    "fabLabel": "Virtual yordamchini ochish",
-    "title": "Virtual yordamchi",
+    "fabLabel": "Virtual yordamçini oçiş",
+    "title": "Virtual yordamçi",
     "subtitle": "Yashil Energiya",
-    "greeting": "Assalomu alaykum! Sayt bo'ylab yo'l topishga va quyosh fotoelektr stansiyalari, mikro GES hamda elektromobillarni quvvatlash stansiyalari haqidagi savollarga yordam beraman. Sizni nima qiziqtiradi?",
+    "greeting": "Assalomu alaykum! Sayt böylab yöl topişga va quyoş fotoelektr stansiyalari, mikro GES hamda elektromobillarni quvvatlaş stansiyalari haqidagi savollarga yordam beraman. Sizni nima qiziqtiradi?",
     "placeholder": "Savolingizni yozing…",
-    "send": "Yuborish",
-    "close": "Yopish",
-    "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
-    "retry": "Qayta urinish",
+    "send": "Yuboriş",
+    "close": "Yopiş",
+    "error": "Xatolik yuz berdi. Iltimos, qayta urinib köring.",
+    "retry": "Qayta uriniş",
     "suggestions": [
-      "Quyosh stansiyasini hisoblash",
-      "Qayerda joylashgansiz?",
+      "Quyoş stansiyasini hisoblaş",
+      "Qayerda joylaşgansiz?",
       "Qanday xizmatlaringiz bor?",
-      "O'rnatishga ariza qanday qoldiriladi?",
-      "EQS qayerda joylashgan?",
+      "Örnatişga ariza qanday qoldiriladi?",
+      "EQS qayerda joylaşgan?",
       "Mikro GES haqida aytib bering",
       "Qanday obyektlarni qurgansiz?",
-      "Kompaniyaning so'nggi yangiliklari"
+      "Kompaniyaning sönggi yangiliklari"
     ],
     "newChat": "Yangi suhbat",
-    "statusProcessing": "So'rovingiz qayta ishlanmoqda…",
+    "statusProcessing": "Sörovingiz qayta işlanmoqda…",
     "statusAlmost": "Ozgina qoldi, biroz kuting…",
-    "timeout": "Qayta ishlash juda uzoq davom etdi va bekor qilindi. Iltimos, qayta urinib ko'ring.",
-    "teaserGreeting": "👋 Assalomu alaykum! Sayt bo'ylab yo'l topishga yordam beraman.",
-    "teaserAnswer": "✅ Javobingiz tayyor — o'qish uchun bosing.",
-    "muteSound": "Ovozni o'chirish",
-    "unmuteSound": "Ovozni yoqish",
-    "overloaded": "Xizmat hozir band. Iltimos, bir daqiqadan so'ng qayta urinib ko'ring."
+    "timeout": "Qayta işlaş juda uzoq davom etdi va bekor qilindi. Iltimos, qayta urinib köring.",
+    "teaserGreeting": "👋 Assalomu alaykum! Sayt böylab yöl topişga yordam beraman.",
+    "teaserAnswer": "✅ Javobingiz tayyor — öqiş uçun bosing.",
+    "muteSound": "Ovozni öçiriş",
+    "unmuteSound": "Ovozni yoqiş",
+    "overloaded": "Xizmat hozir band. Iltimos, bir daqiqadan söng qayta urinib köring."
   },
   "RichText": {
-    "playVideo": "Videoni ko'rish",
+    "playVideo": "Videoni köriş",
     "video": "YouTube videosi"
   }
 }

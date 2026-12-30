@@ -26,7 +26,7 @@ type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
 const LANGUAGE_NAMES: Record<SupportedLocale, string> = {
   en: "English",
   ru: "Russian",
-  uz: "Uzbek",
+  uz: "Uzbek (new Latin alphabet: always write ö, ğ, ş, ç, never o', g', sh, ch; keep the name Yashil Energiya)",
 };
 
 interface AssistantRequest {

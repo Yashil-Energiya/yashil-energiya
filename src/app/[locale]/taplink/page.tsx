@@ -43,8 +43,8 @@ const evGuideCopy = {
     text: "Пошаговая инструкция для электромобиля",
   },
   uz: {
-    title: "Zaryadlash yo'riqnomasi",
-    text: "Elektromobil uchun bosqichma-bosqich qo'llanma",
+    title: "Quvvatlaş yöriqnomasi",
+    text: "Elektromobil uçun bosqiçma-bosqiç qöllanma",
   },
 } satisfies Record<Locale, Record<string, string>>;
 
@@ -98,25 +98,25 @@ const copy = {
   uz: {
     metaTitle: "Yashil Energiya havolalari",
     metaDescription:
-      "Yashil Energiya rasmiy havolalari, quvvatlash ilovasi, elektron pochta va ofis manzili.",
+      "Yashil Energiya rasmiy havolalari, quvvatlaş ilovasi, elektron poçta va ofis manzili.",
     eyebrow: "Rasmiy havolalar",
     title: "Yashil Energiya",
     subtitle:
-      "Sayt, elektromobillarni quvvatlash stansiyalari ilovasi, elektron pochta va ofis manziliga tezkor kirish.",
+      "Sayt, elektromobillarni quvvatlaş stansiyalari ilovasi, elektron poçta va ofis manziliga tezkor kiriş.",
     website: "Rasmiy sayt",
     websiteText: "Yangiliklar, loyihalar va kompaniya haqida",
-    app: "Quvvatlash ilovasi",
-    appText: "Stansiyani toping va quvvatlashni boshlang",
-    email: "Elektron pochta",
+    app: "Quvvatlaş ilovasi",
+    appText: "Stansiyani toping va quvvatlaşni boşlang",
+    email: "Elektron poçta",
     emailText: email,
     map: "Google Mapsdagi ofis",
-    mapText: "Interaktiv xaritani ochish",
-    routeAppsTitle: "Yo'nalishni ochish",
+    mapText: "Interaktiv xaritani oçiş",
+    routeAppsTitle: "Yönalişni oçiş",
     yandexMaps: "Yandex Maps",
     twoGis: "2GIS",
     locationTitle: "Bizning ofis",
-    locationText: "Toshkent shahri, Yunusobod tumani, Bodomzor ko'chasi, 2B",
-    mapTitle: "Yashil Energiya ofisining Toshkentdagi joylashuvi",
+    locationText: "Toşkent şahri, Yunusobod tumani, Bodomzor köçasi, 2B",
+    mapTitle: "Yashil Energiya ofisining Toşkentdagi joylaşuvi",
   },
 } satisfies Record<Locale, Record<string, string>>;
 
